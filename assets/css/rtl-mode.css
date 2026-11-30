@@ -1,0 +1,203 @@
+/* Logical layout follows the direction of the document. */
+:root[dir="rtl"] {
+  --drawer-offset: -100%;
+  --dropdown-marker: -2px;
+  --breadcrumb-angle: -45deg;
+  --accordion-angle: -45deg;
+  --accordion-open-angle: 135deg;
+}
+
+/* Apply only to icons that represent a forward or backward action. */
+[dir="rtl"] [data-directional] {
+  scale: -1 1;
+}
+
+/* Keep English sentences in reading order inside the mirrored utility layouts. */
+[lang="en"][dir="rtl"] .error-page :where(h1, h2, .utility-description) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .coming-soon-page :where(h1, .utility-description, .coming-support, .coming-status, [data-launch-feature]) {
+  direction: ltr;
+}
+
+/* The documentation interface mirrors while English copy and code keep their reading order. */
+[dir="rtl"] .documentation-page {
+  --docs-chevron: 45deg;
+  --docs-open-chevron: -45deg;
+}
+
+[lang="en"][dir="rtl"] .documentation-page .docs-content
+  :where(h1, h2, h3, p:not(.docs-overline), dd) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .documentation-page :is(.docs-search__status, .docs-search__list strong, .docs-search__list span) {
+  direction: ltr;
+  text-align: right;
+}
+
+[dir="rtl"] .documentation-page :where(pre, code, kbd) {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+/* The overlay follows the text while the wedding photograph keeps its composition. */
+[dir="rtl"] .home-page {
+  --home-hero-gradient-direction: to left;
+}
+
+/* English copy follows its reading order within the mirrored layout. */
+[lang="en"][dir="rtl"] .home-page :where(
+  h1, h2, h3, .section-description, .home-hero__description,
+  .home-intro__content > p:not(.section-label), .home-service__description,
+  .home-gallery__caption > span, .home-journey__step p, .home-review blockquote,
+  .home-consult__content > p:not(.section-label)
+) {
+  direction: ltr;
+  text-align: var(--home-rtl-copy-alignment, right);
+}
+
+[dir="rtl"] .home-section-heading { --home-rtl-copy-alignment: center; }
+
+@media (min-width: 640px) {
+  [dir="rtl"] .home-journey__step { --home-rtl-copy-alignment: center; }
+}
+
+/* The atelier mirrors its grids while English sentences retain their reading order. */
+[lang="en"][dir="rtl"] .home-two :where(
+  .atelier-hero__copy :is(h1, p:not(.section-label)),
+  .atelier-hero__strip figcaption > span:last-child,
+  .atelier-heading :is(h2, .section-description),
+  .atelier-service__copy :is(h3, p),
+  .atelier-theme__caption :is(h3, p),
+  .atelier-feature__title :is(h2, p:not(.section-label)),
+  .atelier-feature__story p,
+  .atelier-package__head p,
+  .atelier-package__description,
+  .atelier-spotlight__quote blockquote
+) { direction: ltr; text-align: right; }
+
+[lang="en"][dir="rtl"] .home-two :where(
+  .atelier-manifesto__copy :is(h2, p),
+  .atelier-packages .atelier-heading :is(h2, .section-description),
+  .atelier-invitation__card :is(h2, p)
+) { direction: ltr; text-align: center; }
+
+/* Footer grids and controls follow document direction. Keep English prose intact. */
+[lang="en"][dir="rtl"] .site-footer :where(.footer-heading, .footer-description, .footer-dialog__body) {
+  direction: ltr;
+  text-align: right;
+}
+
+[dir="rtl"] .footer-contact__list li > bdi[dir="ltr"] {
+  text-align: end;
+}
+
+/* Mirror editorial composition and preserve English punctuation and line order. */
+[lang="en"][dir="rtl"] .about-page :where(
+  h1, h2, h3, h4, figcaption:not(.about-team__number),
+  .about-hero__description, .about-story__copy p:not(.section-label),
+  .about-story__detail p, .about-story__signature, .about-principles p:not(.section-label),
+  .about-achievements__introduction .section-description, .about-team .section-description,
+  .about-team__profile-copy p, .about-difference__index p, .about-consultation__panel p:not(.section-label)
+) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .about-page .about-difference .about-heading :is(.section-title, .section-description) {
+  direction: ltr;
+  text-align: center;
+}
+
+/* Keep English copy in reading order while the Services layout mirrors. */
+[lang="en"][dir="rtl"] .services-page :where(
+  h1, h2, h3, figcaption, p:not(.section-label), .services-directory__heading,
+  .services-directory__brief, .services-destination__title, .services-faq__rows summary > span
+) {
+  direction: ltr;
+  text-align: right;
+}
+
+@media (min-width: 768px) {
+  [lang="en"][dir="rtl"] .services-hero__intro p { text-align: left; }
+}
+
+/* Package layouts follow logical direction. English copy and numeric fields stay readable. */
+[lang="en"][dir="rtl"] .packages-page :where(
+  h1, h2, h3, figcaption, p:not(.section-label), dd, dt, .packages-faq__question
+) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .packages-page :is(
+  .packages-hero__content, .packages-faq .packages-heading, .packages-consultation__copy
+) :where(h1, h2, p) { text-align: center; }
+
+[dir="rtl"] .packages-page :is([type="number"], [type="date"]) {
+  direction: ltr;
+  text-align: right;
+}
+
+/* Journal layouts mirror while English titles, dates, captions, and input text keep their reading order. */
+[dir="rtl"] .blog-page { --blog-arrow-angle: 45deg; }
+
+[lang="en"][dir="rtl"] .blog-page :where(
+  h1, h2, h3, p:not(.section-label), .blog-search input, .blog-story__metadata time
+) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .blog-page :is(.blog-masthead__copy, .blog-stories__empty) :where(h1, h3, p) { text-align: center; }
+[lang="en"][dir="rtl"] .blog-page .blog-carousel__count { text-align: center; }
+
+/* Contact grids follow the writing direction while English copy retains its natural reading order. */
+[dir="rtl"] .contact-page { --contact-directional-angle: 45deg; }
+
+[lang="en"][dir="rtl"] .contact-page :where(
+  h1, h2, h3, p:not(.section-label), .contact-faq__question,
+  .contact-form label > span, .contact-form textarea, .contact-form [dir="ltr"]
+) {
+  direction: ltr;
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .contact-page :is(.contact-heading--center, .contact-map__placeholder) :where(h2, p) { text-align: center; }
+[lang="en"][dir="rtl"] .contact-page .contact-hero__signature::before { inset: 0 0 auto auto; }
+[lang="en"][dir="rtl"] .contact-page .contact-form__counter { text-align: left; }
+
+/* Mirror the workspace with English copy and numerical values in their natural reading order. */
+[lang="en"][dir="rtl"] .admin-dashboard :where(h1, h2, h3, h4, .admin-bubble p, .admin-article-body, .admin-welcome__copy > p, .admin-kpi p, .admin-section-head p, .admin-view-heading > p, .admin-stat small) { direction: ltr; text-align: right; }
+[lang="en"][dir="rtl"] .admin-dashboard :where(input[type="search"], textarea, input[dir="ltr"]) { direction: ltr; text-align: right; }
+[lang="en"][dir="rtl"] .admin-dashboard .admin-search input { padding-inline-start: var(--space-3); padding-inline-end: 2.6rem; }
+[lang="en"][dir="rtl"] .admin-dashboard .admin-toast { direction: ltr; text-align: right; }
+[dir="rtl"] .admin-dashboard .admin-topbar__location p { unicode-bidi: plaintext; }
+
+/* Client details mirror in place while English sentences and countdown values remain readable. */
+[lang="en"][dir="rtl"] .client-dashboard :where(.client-welcome__letter > p,.client-kpi > p,.client-view-heading > p,.client-concierge p,.client-document__text,.client-task-list p,.client-theme-card__body > p) {
+  direction: ltr;
+  text-align: right;
+}
+
+[dir="rtl"] .client-dashboard .client-countdown__grid > div { direction: ltr; }
+
+/* Auth grids mirror while the sample English copy and contact details remain readable. */
+[dir="rtl"] .auth-page .auth-input .form-control {
+  padding-left: var(--auth-end-space);
+  padding-right: var(--auth-start-space);
+  text-align: right;
+}
+
+[lang="en"][dir="rtl"] .auth-page :where(
+  .auth-intro h1, .auth-intro > p:last-child, .login-editorial__copy h2, .login-editorial__copy > p:last-child,
+  .register-editorial h2, .register-editorial h3, .register-editorial p, .auth-preview p, .auth-feedback,
+  .auth-field__error, .auth-field__hint, .auth-dialog h2, .auth-dialog__body > p:not(.section-label)
+) {
+  direction: ltr;
+  text-align: right;
+}

@@ -1,0 +1,1629 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ÉVERA Documentation | Wedding Planning HTML Template</title>
+  <meta name="description" content="Install, customize, and deploy the ÉVERA wedding planning template with guides for its website, dashboards, and integrations.">
+  <script src="../assets/js/main.js"></script>
+  <link rel="icon" href="../assets/images/evera-logo.svg#monogram" type="image/svg+xml">
+  <link rel="preload" href="../assets/css/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/css/jost.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl-mode.css">
+</head>
+<body class="documentation-page" id="documentation-top">
+  <a class="btn btn-primary site-skip-link" href="#docs-content">Skip to documentation</a>
+  <header class="docs-header" tabindex="-1">
+    <div class="docs-header__inner">
+      <div class="docs-header__brand">
+        <button class="btn btn-icon docs-menu-toggle" type="button" aria-label="Open documentation menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="docs-menu" data-doc-menu-open hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+        <a class="docs-brand" href="../index.html" aria-label="ÉVERA home">
+          <img class="docs-brand__wordmark site-brand__art site-brand__art--light" src="../assets/images/evera-logo.svg" alt="" width="152" height="44">
+          <img class="docs-brand__wordmark site-brand__art site-brand__art--dark" src="../assets/images/evera-logo.svg#dark" alt="" width="152" height="44">
+          <img class="docs-brand__monogram" src="../assets/images/evera-logo.svg#monogram" alt="" width="42" height="42">
+        </a>
+        <div class="docs-header__label"><span>Documentation</span><bdi>v1.0.0</bdi></div>
+      </div>
+
+      <div class="docs-search-slot" data-doc-search-slot>
+        <div class="docs-search" data-doc-search hidden>
+          <form class="docs-search__form" role="search" aria-label="Documentation search">
+            <label class="visually-hidden" for="docs-search-input">Search documentation</label>
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input type="search" id="docs-search-input" placeholder="Search documentation..." aria-controls="docs-search-results" aria-keyshortcuts="Control+K Meta+K" autocomplete="off" autocapitalize="none" spellcheck="false" dir="auto">
+            <kbd class="docs-search__shortcut" aria-hidden="true">Ctrl K</kbd>
+            <button class="btn btn-icon docs-search__clear" aria-label="Clear search" type="button" data-doc-search-clear hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
+          </form>
+          <div class="docs-search__results" id="docs-search-results" hidden>
+            <p class="docs-search__status" role="status" data-doc-search-status></p>
+            <ul class="docs-search__list" role="list" data-doc-search-list></ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="docs-header__actions">
+        <button class="btn btn-icon docs-search-toggle" type="button" aria-label="Open documentation search" aria-haspopup="dialog" aria-controls="docs-search-dialog" data-doc-search-open hidden><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></button>
+        <button class="btn btn-icon site-actions__theme" type="button" aria-label="Switch to dark mode" data-theme-toggle><svg class="site-icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.825.004.803.401"/></svg><svg class="site-icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.4 1.4m11.34 11.34 1.4 1.4M2 12h2m16 0h2M4.93 19.07l1.4-1.4M17.67 6.33l1.4-1.4"/></svg></button>
+        <button class="btn btn-icon" type="button" aria-label="Switch to right-to-left layout" data-direction-toggle><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3 4 7l4 4M4 7h16m-4 6 4 4-4 4m4-4H4"/></svg></button>
+        <a class="btn btn-primary docs-header__preview" href="../index.html" aria-label="Live Preview"><span>Live Preview</span><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg></a>
+      </div>
+    </div>
+  </header>
+
+  <div class="docs-layout">
+    <aside class="docs-sidebar" data-doc-sidebar>
+      <nav class="docs-nav" aria-label="Documentation sections" data-doc-nav>
+        <p class="docs-nav__label">Guides</p>
+        <details class="docs-nav__group" open>
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 7v14M3 18V5a1 1 0 0 1 1-1h3a5 5 0 0 1 5 3 5 5 0 0 1 5-3h3a1 1 0 0 1 1 1v13h-4a5 5 0 0 0-5 3 5 5 0 0 0-5-3H3Z"/></svg><span>Getting started</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#introduction">Introduction</a></li>
+              <li><a href="#template-features">Template Features</a></li>
+              <li><a href="#system-requirements">System Requirements</a></li>
+              <li><a href="#folder-structure">Folder Structure</a></li>
+              <li><a href="#installation">Installation Guide</a></li>
+              <li><a href="#quick-start">Quick Start</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18m-9 0v12"/></svg><span>Template overview</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#page-list">Complete Page List</a></li>
+              <li><a href="#home-page-one">Home Page 1</a></li>
+              <li><a href="#home-page-two">Home Page 2</a></li>
+              <li><a href="#public-pages">Public Website Pages</a></li>
+              <li><a href="#header-footer">Header &amp; Footer</a></li>
+              <li><a href="#authentication-pages">Authentication Pages</a></li>
+              <li><a href="#utility-pages">Utility Pages</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a1.5 1.5 0 0 0 1-2.6 1.5 1.5 0 0 1 1-2.6H17a4 4 0 0 0 4-4A9 9 0 0 0 12 3Z"/><circle cx="7.5" cy="12" r=".5"/><circle cx="10" cy="7.5" r=".5"/><circle cx="14.5" cy="7.5" r=".5"/><circle cx="17" cy="11.5" r=".5"/></svg><span>Customization</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#design-system">Global Design System</a></li>
+              <li><a href="#colors">Colors</a></li>
+              <li><a href="#typography">Typography</a></li>
+              <li><a href="#logo-branding">Logo &amp; Branding</a></li>
+              <li><a href="#images-assets">Images &amp; Assets</a></li>
+              <li><a href="#buttons-forms">Buttons &amp; Forms</a></li>
+              <li><a href="#responsive-layout">Responsive Layout</a></li>
+              <li><a href="#dark-mode">Dark Mode</a></li>
+              <li><a href="#rtl-support">RTL Support</a></li>
+              <li><a href="#javascript">JavaScript Functionality</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg><span>Dashboard documentation</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#admin-dashboard">Admin Dashboard</a></li>
+              <li><a href="#client-dashboard">Client Dashboard</a></li>
+              <li><a href="#charts-graphs">Charts &amp; Graphs</a></li>
+              <li><a href="#dashboard-data">Dashboard Data</a></li>
+              <li><a href="#messaging">Messaging Functionality</a></li>
+              <li><a href="#permissions">Authentication &amp; Permissions</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5M9 8V3m6 5V3m3 5v5a4 4 0 0 1-4 4h-4a4 4 0 0 1-4-4V8m-2 0h16"/></svg><span>Integrations</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#contact-forms">Contact Forms</a></li>
+              <li><a href="#newsletter">Newsletter Integration</a></li>
+              <li><a href="#google-maps">Google Maps</a></li>
+              <li><a href="#payment-gateway">Payment Gateway</a></li>
+              <li><a href="#social-auth">Social Authentication</a></li>
+              <li><a href="#backend">Backend Integration</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></svg><span>Deployment</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#local-development">Local Development</a></li>
+              <li><a href="#hosting-deployment">Hosting &amp; Deployment</a></li>
+              <li><a href="#custom-404">Custom 404 Configuration</a></li>
+              <li><a href="#seo">SEO Configuration</a></li>
+              <li><a href="#performance">Performance Optimization</a></li>
+            </ul>
+          </details>
+          <details class="docs-nav__group">
+            <summary><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3m.08 4h.01"/></svg><span>Support &amp; resources</span>
+            </summary>
+            <ul role="list">
+              <li><a href="#accessibility">Accessibility</a></li>
+              <li><a href="#troubleshooting">Troubleshooting</a></li>
+              <li><a href="#faq">Frequently Asked Questions</a></li>
+              <li><a href="#credits">Credits &amp; Licenses</a></li>
+              <li><a href="#changelog">Changelog</a></li>
+              <li><a href="#support">Support Information</a></li>
+            </ul>
+          </details>
+      </nav>
+    </aside>
+
+    <main class="docs-content" id="docs-content" tabindex="-1">
+      <section class="docs-section docs-section--intro" id="introduction" data-doc-section data-doc-title="Introduction" data-doc-keywords="welcome commercial ÉVERA version HTML" aria-labelledby="docs-title" tabindex="-1">
+        <div class="docs-hero">
+          <div class="docs-hero__copy">
+            <p class="docs-overline">Welcome to ÉVERA</p>
+            <h1 id="docs-title">Your Guide to <em>Beautiful Beginnings.</em></h1>
+            <p class="docs-hero__description docs-copytext">Discover everything you need to install, customize, manage, and launch your ÉVERA Luxury Wedding Planning &amp; Decoration HTML Template. This documentation provides a complete guide to creating an elegant and professional wedding planning website.</p>
+            <div class="docs-actions">
+              <a class="btn btn-primary" href="#installation">Get Started</a>
+              <a class="btn btn-outline" href="../index.html">Live Preview</a>
+            </div>
+          </div>
+          <div class="docs-hero__details">
+            <img src="../assets/images/evera-logo.svg#monogram" width="36" height="36" alt="">
+            <dl>
+              <div><dt>Template</dt><dd>ÉVERA Wedding Planning &amp; Decoration</dd></div>
+              <div><dt>Version</dt><dd><bdi>1.0.0</bdi> · Initial release</dd></div>
+              <div><dt>Category</dt><dd>Wedding &amp; events</dd></div>
+              <div><dt>Stack</dt><dd>HTML · CSS · JavaScript</dd></div>
+              <div><dt>Documentation</dt><dd>Setup to deployment</dd></div>
+            </dl>
+          </div>
+        </div>
+        <div class="docs-stats" aria-label="Template at a glance">
+            <div><strong>14</strong><span>Website pages</span>
+            </div>
+            <div><strong>2</strong><span>Homepage layouts</span>
+            </div>
+            <div><strong>2</strong><span>Demo dashboards</span>
+            </div>
+            <div><strong>4</strong><span>Theme &amp; direction combinations</span>
+            </div>
+          </div>
+      </section>
+
+      <section class="docs-section" id="template-features" data-doc-section data-doc-title="Template Features" data-doc-keywords="features lightbox blog wedding planner forms chart checklist" aria-labelledby="template-features-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="template-features-title">Template Features</h2>
+          <p class="docs-lede">A public wedding website and two browser-based demonstration workspaces.</p>
+        </header>
+        <div class="docs-feature-grid">
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18m-9 0v12"/></svg>
+              <h3>Editorial website</h3>
+              <p>Two homepages, a service catalogue, package comparison, and a searchable Wedding Journal.</p>
+            </article>
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 1 0 0 18h1.5a1.5 1.5 0 0 0 1-2.6 1.5 1.5 0 0 1 1-2.6H17a4 4 0 0 0 4-4A9 9 0 0 0 12 3Z"/><circle cx="7.5" cy="12" r=".5"/><circle cx="10" cy="7.5" r=".5"/><circle cx="14.5" cy="7.5" r=".5"/><circle cx="17" cy="11.5" r=".5"/></svg>
+              <h3>Shared design system</h3>
+              <p>Brand tokens, responsive layouts, Dark Mode, right-to-left direction, and local fonts.</p>
+            </article>
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
+              <h3>Studio operations</h3>
+              <p>Demo clients, bookings, calendars, vendor and decor records, invoices, and chart-driven reports.</p>
+            </article>
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78Z"/></svg>
+              <h3>Wedding planning</h3>
+              <p>Demo countdown, checklist, guest RSVPs, budget, installments, documents, and planner conversations.</p>
+            </article>
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-3.5 7-9V5l-7-3-7 3v8c0 5.5 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/></svg>
+              <h3>Account interfaces</h3>
+              <p>Local sign-in, registration, recovery, and provider demos. Add production identity and authorization before launch.</p>
+            </article>
+            <article><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m16.24 7.76-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z"/></svg>
+              <h3>Support pages</h3>
+              <p>Consultation and newsletter form previews, a custom 404 template, and a configurable Coming Soon announcement.</p>
+            </article>
+          </div>
+      </section>
+
+      <section class="docs-section" id="system-requirements" data-doc-section data-doc-title="System Requirements" data-doc-keywords="install dependencies Node npm browser local server CDN" aria-labelledby="system-requirements-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="system-requirements-title">System Requirements</h2>
+          <p class="docs-lede">Serve the files over HTTP from one folder and use a current browser.</p>
+        </header>
+        <dl class="docs-definitions">
+            <div>
+              <dt>Browser</dt>
+              <dd>Use a current Chrome, Edge, Firefox, or Safari with native dialogs, JavaScript, CSS Grid, and local storage. See the README for verified test coverage.</dd>
+            </div>
+        <div><dt>Editor</dt><dd>VS Code or any text editor. Git is optional for tracking template changes.</dd></div>
+        <div><dt>Local web server</dt><dd>Use VS Code Live Server or any static server. No package installation, build step, PHP, or database is required to preview.</dd></div>
+        <div><dt>Technology</dt><dd>HTML5, CSS Grid and Flexbox, browser JavaScript, local Lucide SVGs, WOFF2 fonts, and Chart.js 4.5.1 in the dashboards.</dd></div>
+        <div>
+              <dt>Network access</dt>
+              <dd>Core runtime assets are local. An internet connection is needed for deployed hosting, outbound reference links, and any configured external integration.</dd>
+            </div>
+          </dl>
+      </section>
+
+      <section class="docs-section" id="folder-structure" data-doc-section data-doc-title="Folder Structure" data-doc-keywords="tree directory architecture file paths copy" aria-labelledby="folder-structure-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="folder-structure-title">Folder Structure</h2>
+          <p class="docs-lede">Keep the directories together so assets, preview links, and subdirectory hosting resolve correctly.</p>
+        </header>
+        <div class="docs-code">
+            <div class="docs-code__bar"><span>Project structure</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy structure</button>
+            </div>
+            <pre tabindex="0" aria-label="Project structure"><code>evera/
+├── index.html
+├── README.md
+├── documentation/
+│   └── index.html
+├── pages/
+│   ├── homepage2.html
+│   ├── about.html
+│   ├── services.html
+│   ├── packages.html
+│   ├── blog.html
+│   ├── blog-details.html
+│   ├── contact.html
+│   ├── login.html
+│   ├── register.html
+│   ├── admin-dashboard.html
+│   ├── client-dashboard.html
+│   ├── 404.html
+│   └── coming-soon.html
+└── assets/
+    ├── css/
+    │   ├── style.css
+    │   ├── dark-mode.css
+    │   ├── rtl-mode.css
+    │   ├── cormorant-garamond.woff2
+    │   ├── cormorant-garamond-italic.woff2
+    │   ├── jost.woff2
+    │   └── font-licenses.txt
+    ├── images/
+    │   ├── evera-logo.svg
+    │   ├── auth-google-mark.png
+    │   ├── auth-apple-mark.png
+    │   └── … page-specific wedding WebP assets
+    └── js/
+        ├── main.js
+        ├── dashboard.js
+        └── vendor/
+            ├── chart.umd.min.js
+            └── chart-license.md</code></pre>
+          </div>
+          <dl class="docs-definitions">
+            <div>
+              <dt>Root</dt>
+              <dd><code>index.html</code> is the primary public entry and <code>README.md</code> is the handover guide.</dd>
+            </div>
+        <div><dt><code>pages/</code></dt><dd>Public, account, dashboard, and utility HTML files.</dd></div>
+        <div><dt><code>documentation/</code></dt><dd>The static documentation site entry.</dd></div>
+        <div><dt><code>assets/css/</code></dt><dd>Shared layout and theme sheets, font files, and the font license notices.</dd></div>
+        <div><dt><code>assets/images/</code></dt><dd>Studio logo, sign-in provider marks, and wedding photographs grouped by page.</dd></div>
+        <div>
+              <dt><code>assets/js/</code>
+              </dt>
+              <dd>Public and documentation interactions in <code>main.js</code>, dashboards in <code>dashboard.js</code>, and the Chart.js build and MIT notice in <code>vendor/</code>.</dd>
+            </div>
+          </dl>
+      </section>
+
+      <section class="docs-section" id="installation" data-doc-section data-doc-title="Installation Guide" data-doc-keywords="setup Python Live Server port 8000 extract local" aria-labelledby="installation-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="installation-title">Installation Guide</h2>
+          <p class="docs-lede">Follow these steps from the folder that contains the main index.html.</p>
+        </header>
+        <ol class="docs-steps">
+            <li>
+              <h3>Extract the template</h3>
+              <p>Unzip the download into a writable project folder. Preserve <code>assets/</code>, <code>pages/</code>, and <code>documentation/</code>.</p>
+            </li>
+            <li>
+              <h3>Open the project</h3>
+              <p>Use VS Code’s <strong>File → Open Folder</strong> and select the extracted root.</p>
+            </li>
+            <li>
+              <h3>Start a local server</h3>
+              <p>Open <code>index.html</code> with VS Code Live Server, or run the following command if Python is installed.</p>
+              <div class="docs-code">
+                <div class="docs-code__bar"><span>Optional Python command</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+                </div>
+                <pre tabindex="0" aria-label="Optional Python command"><code>python -m http.server 8000</code></pre>
+              </div>
+            </li>
+            <li>
+              <h3>Preview the website</h3>
+              <p>With the Python example, open <code>http://localhost:8000/</code>. With Live Server, use the address it prints.</p>
+            </li>
+            <li>
+              <h3>Open documentation</h3>
+              <p>Append <code>/documentation/</code> to the local server address. The README also links directly to this page.</p>
+            </li>
+            <li>
+              <h3>Customize the template</h3>
+              <p>Update the logo, brand tokens, copy, images, footer contacts, social profiles, services, and packages. When editing dashboard examples, start with the data guide and keep record references intact.</p>
+            </li>
+          </ol>
+      </section>
+
+      <section class="docs-section" id="quick-start" data-doc-section data-doc-title="Quick Start" data-doc-keywords="quick setup live preview handover" aria-labelledby="quick-start-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="quick-start-title">Quick Start</h2>
+          <p class="docs-lede">Use one local origin when comparing the public pages and dashboard demos.</p>
+        </header>
+        <ol>
+            <li>Open the homepage and follow the main navigation to Services, Packages, and Contact.</li>
+            <li>Toggle Dark Mode and RTL, then navigate to another page to check persistence.</li>
+            <li>Open one dashboard preview with fictional values and confirm that records remain on the same origin.</li>
+            <li>Work through the branding and deployment sections before replacing sample copy with production details.</li>
+          </ol>
+          <div class="docs-actions"><a class="btn btn-primary" href="../index.html">Open homepage</a><a class="btn btn-outline" href="../README.md">Read the README</a>
+          </div>
+      </section>
+
+      <section class="docs-section" id="page-list" data-doc-section data-doc-title="Complete Page List" data-doc-keywords="page index list previews route standalone" aria-labelledby="page-list-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="page-list-title">Complete Page List</h2>
+          <p class="docs-lede">The directory covers all 14 template pages. This documentation page is a separate guide.</p>
+        </header>
+        <ul class="docs-directory" role="list">
+            <li>
+              <div>
+                <h3>Home Page 1</h3><code>index.html</code>
+                <p>Classic editorial homepage with a cinematic hero, service showcases, a gallery lightbox, and testimonials.</p>
+              </div><a class="btn btn-outline" href="../index.html">Preview Home Page 1</a>
+            </li>
+            <li>
+              <div>
+                <h3>Home Page 2</h3><code>pages/homepage2.html</code>
+                <p>Atelier homepage with a service selector, celebration themes, featured work, and package previews.</p>
+              </div><a class="btn btn-outline" href="../pages/homepage2.html">Preview Home Page 2</a>
+            </li>
+            <li>
+              <div>
+                <h3>About Us</h3><code>pages/about.html</code>
+                <p>Studio story, principles, sample team and milestones, approach, and a consultation invitation.</p>
+              </div><a class="btn btn-outline" href="../pages/about.html">Preview About Us</a>
+            </li>
+            <li>
+              <div>
+                <h3>Services</h3><code>pages/services.html</code>
+                <p>Service catalogue, destination selector, anchored service details, and expandable FAQs.</p>
+              </div><a class="btn btn-outline" href="../pages/services.html">Preview Services</a>
+            </li>
+            <li>
+              <div>
+                <h3>Packages</h3><code>pages/packages.html</code>
+                <p>Essential, Signature, and Prestige tiers, comparison filters, enhancements, and an inquiry customizer.</p>
+              </div><a class="btn btn-outline" href="../pages/packages.html">Preview Packages</a>
+            </li>
+            <li>
+              <div>
+                <h3>Blog</h3><code>pages/blog.html</code>
+                <p>Wedding Journal with sample stories, category filters, search, pagination, and a newsletter demo.</p>
+              </div><a class="btn btn-outline" href="../pages/blog.html">Preview Blog</a>
+            </li>
+            <li>
+              <div>
+                <h3>Blog Details</h3><code>pages/blog-details.html</code>
+                <p>Loads an article by slug, with related stories and recovery for an unknown slug.</p>
+              </div><a class="btn btn-outline" href="../pages/blog-details.html">Preview Blog Details</a>
+            </li>
+            <li>
+              <div>
+                <h3>Contact Us</h3><code>pages/contact.html</code>
+                <p>Consultation inquiry with package preferences, form validation, consent, and configurable map links.</p>
+              </div><a class="btn btn-outline" href="../pages/contact.html">Preview Contact Us</a>
+            </li>
+            <li>
+              <div>
+                <h3>Login</h3><code>pages/login.html</code>
+                <p>Demo sign-in, password visibility and recovery, provider dialogs, and dashboard preview links.</p>
+              </div><a class="btn btn-outline" href="../pages/login.html">Preview Login</a>
+            </li>
+            <li>
+              <div>
+                <h3>Register</h3><code>pages/register.html</code>
+                <p>Demo account form with password strength guidance, confirmation, and policy dialogs.</p>
+              </div><a class="btn btn-outline" href="../pages/register.html">Preview Register</a>
+            </li>
+            <li>
+              <div>
+                <h3>Admin Dashboard</h3><code>pages/admin-dashboard.html</code>
+                <p>Demo studio operations, analytics, invoices, and locally saved management records.</p>
+              </div><a class="btn btn-outline" href="../pages/admin-dashboard.html">Admin demo preview</a>
+            </li>
+            <li>
+              <div>
+                <h3>Client Dashboard</h3><code>pages/client-dashboard.html</code>
+                <p>Demo wedding workspace with a checklist, guest list, budget, timeline, and planner conversation.</p>
+              </div><a class="btn btn-outline" href="../pages/client-dashboard.html">Client demo preview</a>
+            </li>
+            <li>
+              <div>
+                <h3>404</h3><code>pages/404.html</code>
+                <p>Editorial error template with recovery links and a safe homepage fallback.</p>
+              </div><a class="btn btn-outline" href="../pages/404.html">Preview 404</a>
+            </li>
+            <li>
+              <div>
+                <h3>Coming Soon</h3><code>pages/coming-soon.html</code>
+                <p>Invitation-style announcement with an optional fixed-date countdown and feature labels.</p>
+              </div><a class="btn btn-outline" href="../pages/coming-soon.html">Preview Coming Soon</a>
+            </li>
+          </ul>
+      </section>
+
+      <section class="docs-section" id="home-page-one" data-doc-section data-doc-title="Home Page 1" data-doc-keywords="classic cinematic gallery testimonial" aria-labelledby="home-page-one-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="home-page-one-title">Home Page 1</h2>
+          <p class="docs-lede">The classic editorial homepage opens at the project root.</p>
+        </header>
+        <p>The cinematic hero leads into the studio introduction, four service showcases, a gallery lightbox, the planning journey, a testimonial carousel, and a consultation invitation.</p>
+          <p>Replace <code>home-*.webp</code> photography and review copy in <code>index.html</code>. Keep service-card destinations tied to the corresponding <code>services.html</code> anchors.</p><a class="btn btn-outline" href="../index.html">Preview Home Page 1</a>
+      </section>
+
+      <section class="docs-section" id="home-page-two" data-doc-section data-doc-title="Home Page 2" data-doc-keywords="atelier accordion tabs themes" aria-labelledby="home-page-two-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="home-page-two-title">Home Page 2</h2>
+          <p class="docs-lede">The Bespoke Wedding Atelier provides an alternate editorial composition.</p>
+        </header>
+        <p>The service selector adapts between tabs and a small-screen disclosure layout. The page also includes celebration themes, featured work, package cards, studio testimonials, and a consultation invitation.</p>
+          <p>Edit <code>pages/homepage2.html</code> and the <code>atelier-*.webp</code> collection. Preserve the service trigger relationships and named package anchors.</p><a class="btn btn-outline" href="../pages/homepage2.html">Preview Home Page 2</a>
+      </section>
+
+      <section class="docs-section" id="public-pages" data-doc-section data-doc-title="Public Website Pages" data-doc-keywords="sections article journal gallery landing" aria-labelledby="public-pages-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="public-pages-title">Public Website Pages</h2>
+          <p class="docs-lede">About, Services, Packages, the Journal, and Contact share the public navigation.</p>
+        </header>
+        <dl class="docs-definitions">
+            <div>
+              <dt><a href="../pages/about.html">About Us</a>
+              </dt>
+              <dd>Replace sample milestones, team names, portraits, and team bios with approved business content.</dd>
+            </div>
+        <div>
+              <dt><a href="../pages/services.html">Services</a>
+              </dt>
+              <dd>Edit service details and destination copy. Keep IDs such as <code>wedding-planning</code> stable to preserve deep links.</dd>
+            </div>
+        <div>
+              <dt><a href="../pages/packages.html">Packages</a>
+              </dt>
+              <dd>Update inclusions, comparison rows, enhancement options, and the consultation handoff. Sync changed option keys with <code>weddingOptions</code> in <code>main.js</code>.</dd>
+            </div>
+        <div>
+              <dt><a href="../pages/blog.html">Wedding Journal</a>
+              </dt>
+              <dd>Sample stories are defined in <code>main.js</code>. Keep slugs unique and preserve published URLs.</dd>
+            </div>
+        <div>
+              <dt><a href="../pages/contact.html">Contact</a>
+              </dt>
+              <dd>Replace sample contact copy and configure the endpoint and map only after the production details are confirmed.</dd>
+            </div>
+          </dl>
+      </section>
+
+      <section class="docs-section" id="header-footer" data-doc-section data-doc-title="Header &amp; Footer" data-doc-keywords="nav menu dropdown site header site footer copyright mobile drawer socials" aria-labelledby="header-footer-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="header-footer-title">Header &amp; Footer</h2>
+          <p class="docs-lede">The eight public HTML pages carry matching header and footer markup.</p>
+        </header>
+        <h3>Update shared navigation</h3>
+          <p>The public header contains Home and Blog dropdowns, About, Services, Packages, Contact, a Dashboard dropdown, theme and RTL controls, and Login. Update markup in all eight public files. Root links use <code>pages/</code>. Links from a file in <code>pages/</code> generally use a sibling filename or <code>../index.html</code>.</p>
+          <p>Keep <code>data-dropdown-toggle</code>, matching <code>aria-controls</code> IDs, and <code>aria-expanded</code> on dropdown buttons. The script moves the same nav and Login link between desktop slots and the drawer at 1024px. Test long labels at desktop widths and leave drawer controls as buttons.</p>
+          <h3>Update the footer</h3>
+          <p>Edit the brand description, quick and service links, studio address, verified phone and email, social profiles, legal dialogs, and copyright line. Demo contact entries are plain text. Replace them with verified <code>tel:</code> and <code>mailto:</code> links and remove the demo label when ready. Replace each social placeholder with a link to the official profile. Use approved Privacy Policy and Terms &amp; Conditions copy.</p>
+          <p>Authentication, dashboards, utility pages, and this guide have their own navigation layouts.</p>
+      </section>
+
+      <section class="docs-section" id="authentication-pages" data-doc-section data-doc-title="Authentication Pages" data-doc-keywords="account password forgot credentials OAuth privacy terms" aria-labelledby="authentication-pages-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="authentication-pages-title">Authentication Pages</h2>
+          <p class="docs-lede">The account screens demonstrate interaction and validation.</p>
+        </header>
+        <p>Login validates required fields, supports password visibility, and opens local recovery and Google or Apple dialogs. Register validates name, email, phone, password length and confirmation, and agreement fields. After a valid submission, the forms show demo feedback and clear password fields.</p>
+          <aside class="docs-note"><strong>Demo access</strong>
+            <p>The dashboard preview links open fictional workspaces directly. For real accounts, connect an identity service and protect dashboard routes on the server.</p>
+          </aside>
+          <div class="docs-actions"><a class="btn btn-outline" href="../pages/login.html">Preview sign-in</a><a class="btn btn-outline" href="../pages/register.html">Preview registration</a>
+          </div>
+      </section>
+
+      <section class="docs-section" id="utility-pages" data-doc-section data-doc-title="Utility Pages" data-doc-keywords="not found 404 launch date time zone countdown launch-at feature parameter" aria-labelledby="utility-pages-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="utility-pages-title">Utility Pages</h2>
+          <p class="docs-lede">A recovery page and a launch announcement have distinct branded layouts.</p>
+        </header>
+        <h3>404 and Journal recovery</h3>
+          <p>The 404 template links to Home, Services, and other public pages. Go Back only uses a verified same-site history entry when the browser exposes that information, with the homepage as fallback. An invalid Journal article slug displays a recovery link to the Journal and adds <code>noindex</code>. Configure real missing-route responses on your host.</p>
+          <h3>Coming Soon announcement</h3>
+          <p>Set <code>data-launch-at</code> in <code>pages/coming-soon.html</code> to the real launch date and time with seconds and <code>Z</code> or an explicit UTC offset. The empty default shows the announcement. At zero, the countdown stops and shows the completion message. A notification signup is not included.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>Example timestamp for Coming Soon</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="Example timestamp for Coming Soon"><code>data-launch-at=&quot;2027-06-15T18:00:00+05:30&quot;</code></pre>
+          </div>
+          <p>Optional <code>?feature=</code> values are <code>invitation-designer</code>, <code>advanced-seating-planner</code>, <code>virtual-venue-tours</code>, and <code>live-wedding-streaming</code>. Unknown values are ignored. The labels can identify future features and do not enable those services.</p>
+          <div class="docs-actions"><a class="btn btn-outline" href="../pages/404.html">Preview 404</a><a class="btn btn-outline" href="../pages/coming-soon.html">Preview Coming Soon</a>
+          </div>
+      </section>
+
+      <section class="docs-section" id="design-system" data-doc-section data-doc-title="Global Design System" data-doc-keywords="CSS tokens gutter reset cascade typography layout design" aria-labelledby="design-system-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="design-system-title">Global Design System</h2>
+          <p class="docs-lede">The shared evera cascade layer holds the global defaults. Page selectors add the layout each workspace needs.</p>
+        </header>
+        <dl class="docs-definitions">
+            <div>
+              <dt><code>style.css</code>
+              </dt>
+              <dd>CSS reset, fonts, root tokens, typography, containers, spacing, reusable grid and cards, buttons, forms, navigation, header, footer, page styles, dashboards, and this guide.</dd>
+            </div>
+        <div><dt><code>dark-mode.css</code></dt><dd>Theme variables and component overrides under <code>[data-theme="dark"]</code>.</dd></div>
+        <div><dt><code>rtl-mode.css</code></dt><dd>Direction-specific layout, mirroring, and reading-order corrections under <code>[dir="rtl"]</code>.</dd></div>
+        <div>
+              <dt>Containers and spacing</dt>
+              <dd><code>--container: 90rem</code> and <code>--container-wide: 102rem</code> cap the content area. <code>--gutter</code>, <code>--section-space</code>, and <code>--grid-gap</code> change with the viewport.</dd>
+            </div>
+          </dl>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/css/style.css · shared layout</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/css/style.css · shared layout"><code>*, *::before, *::after { box-sizing: border-box; }
+
+.container { max-inline-size: calc(var(--container) + 2 * var(--gutter)); }
+.section { padding-block: var(--section-space); }</code></pre>
+          </div>
+          <p>Update a root token only when you want a site-wide change. For a page variation, place the override under the relevant page class, such as <code>.home-two</code> or <code>.documentation-page</code>. Keep component selectors narrow and verify both themes.</p>
+      </section>
+
+      <section class="docs-section" id="colors" data-doc-section data-doc-title="Colors" data-doc-keywords="palette hex swatch color #652D46 #B89B72 #FCF9F5" aria-labelledby="colors-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="colors-title">Colors</h2>
+          <p class="docs-lede">Royal Burgundy and Champagne Gold anchor the palette. Copy a value to use it in your stylesheet.</p>
+        </header>
+        <ul class="docs-palette" role="list">
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--burgundy" aria-hidden="true"></span>
+              <h3>Royal Burgundy</h3><code>#652D46</code>
+              <p>Primary buttons and brand surfaces</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Royal Burgundy hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--champagne" aria-hidden="true"></span>
+              <h3>Champagne Gold</h3><code>#B89B72</code>
+              <p>Ornaments and borders</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Champagne Gold hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--ivory" aria-hidden="true"></span>
+              <h3>Luxury Ivory</h3><code>#FCF9F5</code>
+              <p>Light page background</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Luxury Ivory hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--white" aria-hidden="true"></span>
+              <h3>White</h3><code>#FFFFFF</code>
+              <p>Light panels and controls</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy White hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--ink" aria-hidden="true"></span>
+              <h3>Primary text</h3><code>#241C20</code>
+              <p>Headings and body text</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Primary text hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--muted" aria-hidden="true"></span>
+              <h3>Secondary text</h3><code>#655B60</code>
+              <p>Supporting copy</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Secondary text hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--border" aria-hidden="true"></span>
+              <h3>Border</h3><code>#E6DED6</code>
+              <p>Light separators</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Border hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--dark" aria-hidden="true"></span>
+              <h3>Dark background</h3><code>#161416</code>
+              <p>Dark page background</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Dark background hex" hidden>Copy HEX</button>
+            </li>
+            <li data-doc-swatch><span class="docs-swatch docs-swatch--dark-surface" aria-hidden="true"></span>
+              <h3>Dark surface</h3><code>#211D20</code>
+              <p>Dark panels and controls</p><button class="btn docs-copy" data-doc-copy type="button" aria-label="Copy Dark surface hex" hidden>Copy HEX</button>
+            </li>
+          </ul>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/css/style.css · selected brand tokens</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/css/style.css · selected brand tokens"><code>:root {
+  <span class="docs-code__token">--color-burgundy</span>: #652d46;
+  <span class="docs-code__token">--color-champagne</span>: #b89b72;
+  <span class="docs-code__token">--color-accent</span>: var(--color-burgundy);
+}</code></pre>
+          </div>
+          <p>Change <code>--color-burgundy</code> and <code>--color-champagne</code> in <code>style.css</code>. Review dark overrides, focus indicators, and hover states after a change. Check text and interactive controls against the backgrounds where they appear.</p>
+      </section>
+
+      <section class="docs-section" id="typography" data-doc-section data-doc-title="Typography" data-doc-keywords="font face google fonts Cormorant Garamond Jost fallback specimen weights" aria-labelledby="typography-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="typography-title">Typography</h2>
+          <p class="docs-lede">Cormorant Garamond sets the editorial headings. Jost sets the body, labels, and controls.</p>
+        </header>
+        <dl class="docs-type">
+            <div>
+              <dt>H1 <small>38 / 50 / 64 px</small>
+              </dt>
+              <dd class="docs-type--h1">An Extraordinary Beginning</dd>
+            </div>
+            <div>
+              <dt>H2 <small>32 / 42 / 52 px</small>
+              </dt>
+              <dd class="docs-type--h2">A Celebration Uniquely Yours</dd>
+            </div>
+            <div>
+              <dt>H3 <small>26 / 30 / 36 px</small>
+              </dt>
+              <dd class="docs-type--h3">The Wedding Atelier</dd>
+            </div>
+            <div>
+              <dt>H4 <small>24 / 26 / 28 px</small>
+              </dt>
+              <dd class="docs-type--h4">Private Consultations</dd>
+            </div>
+            <div>
+              <dt>H5 <small>20 / 22 / 24 px</small>
+              </dt>
+              <dd class="docs-type--h5">Thoughtful Details</dd>
+            </div>
+            <div>
+              <dt>H6 <small>18 / 19 / 20 px</small>
+              </dt>
+              <dd class="docs-type--h6">Wedding Services</dd>
+            </div>
+            <div>
+              <dt>Body paragraph <small>16 / 16 / 17 px</small>
+              </dt>
+              <dd class="docs-type--body">Thoughtful design makes room for every meaningful detail.</dd>
+            </div>
+            <div>
+              <dt>Card description <small>16 / 16 / 17 px</small>
+              </dt>
+              <dd class="docs-type--card">A concise description helps readers compare choices.</dd>
+            </div>
+            <div>
+              <dt>Button text <small>16 / 16 / 16 px</small>
+              </dt>
+              <dd class="docs-type--button">Explore the collection</dd>
+            </div>
+            <div>
+              <dt>Form label <small>16 / 16 / 17 px</small>
+              </dt>
+              <dd class="docs-type--label">Email address</dd>
+            </div>
+          </dl>
+          <p>The sizes shown are the shared values at base, 640px, and 1024px, in that order, assuming a 16px root. The editorial hero token runs at 42, 58, and 76px. Individual pages can override headings. Button text uses <code>--font-ui</code>. Basic form labels inherit the body size and use medium weight.</p>
+          <p>The WOFF2 files are served from <code>assets/css/</code>. To change fonts, update the <code>@font-face</code> source, family stacks, preloads, and license notices. Keep fallback families such as Georgia and Segoe UI. Under the default <code>font-display: swap</code>, fallback text can appear before the local font finishes loading.</p>
+          <p>Retain the SIL Open Font License notices for the bundled fonts. <a href="../assets/css/font-licenses.txt">Bundled font notices</a>.</p>
+      </section>
+
+      <section class="docs-section" id="logo-branding" data-doc-section data-doc-title="Logo &amp; Branding" data-doc-keywords="wordmark monogram favicon brand alt logo" aria-labelledby="logo-branding-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="logo-branding-title">Logo &amp; Branding</h2>
+          <p class="docs-lede">Use the existing SVG variants or replace each reference consistently.</p>
+        </header>
+        <p>The logo is <code>assets/images/evera-logo.svg</code>. The default artwork works on light surfaces. The <code>#dark</code> variant is used on dark surfaces and <code>#monogram</code> crops to the emblem. Update light and dark variants, favicons, and accessible logo names when replacing the brand.</p>
+          <p>Update ÉVERA in page titles, headings, footer copy, structured data, and documentation. Review dashboard shells and account pages as well as the public templates. Keep dimensions on replacement logo images to preserve layout.</p>
+      </section>
+
+      <section class="docs-section" id="images-assets" data-doc-section data-doc-title="Images &amp; Assets" data-doc-keywords="image webp optimize picture lazy load srcset alt crop photography source" aria-labelledby="images-assets-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="images-assets-title">Images &amp; Assets</h2>
+          <p class="docs-lede">The image directory groups wedding photography by page and carries the logo and provider marks.</p>
+        </header>
+        <ol>
+            <li>Choose an owned or appropriately licensed replacement with a similar crop. Update both <code>src</code> and <code>srcset</code> if variants are supplied.</li>
+            <li>Export WebP at a practical resolution for each layout. Update intrinsic <code>width</code> and <code>height</code> to match the replacement and preserve reserved space.</li>
+            <li>Use the existing <code>aspect-ratio</code> and <code>object-fit: cover</code> where appropriate. Adjust the focal point with <code>object-position</code> and verify mobile crops.</li>
+            <li>Use descriptive <code>alt</code> for informative images and empty <code>alt</code> for purely decorative artwork. Keep hero loading eager where it drives LCP and lazy-load offscreen photographs.</li>
+          </ol>
+          <p>The 404 entrance and Coming Soon reception assets were generated with ImageGen for the template. The wider collection has no per-file provenance or redistribution manifest in this checkout. Confirm source and commercial permissions for each asset you distribute, including replacement imagery.</p>
+      </section>
+
+      <section class="docs-section" id="buttons-forms" data-doc-section data-doc-title="Buttons &amp; Forms" data-doc-keywords="CSS form-control form-label btn btn-primary focus submit" aria-labelledby="buttons-forms-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="buttons-forms-title">Buttons &amp; Forms</h2>
+          <p class="docs-lede">Shared control styles preserve sizing, keyboard visibility, and state feedback.</p>
+        </header>
+        <p>Use <code>.btn-primary</code> for the main action, <code>.btn-secondary</code> or <code>.btn-outline</code> for alternate actions, and <code>.btn-icon</code> with an accessible name for icon-only controls. Use links for navigation and buttons for actions. Keep 44px touch targets on compact interface controls.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>Shared control markup</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="Shared control markup"><code>&lt;label class=&quot;form-label&quot; for=&quot;studio-email&quot;&gt;Email address&lt;/label&gt;
+&lt;input class=&quot;form-control&quot; id=&quot;studio-email&quot; name=&quot;email&quot; type=&quot;email&quot; required&gt;</code></pre>
+          </div>
+          <p>Preserve label and input ID bindings, field help via <code>aria-describedby</code>, and meaningful validation text. For submitted personal information, review the message handling and server requirements in Contact Forms.</p>
+      </section>
+
+      <section class="docs-section" id="responsive-layout" data-doc-section data-doc-title="Responsive Layout" data-doc-keywords="breakpoint 320 375 480 640 768 820 1024 1280 1440 1560 1920 responsive sidebar table" aria-labelledby="responsive-layout-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="responsive-layout-title">Responsive Layout</h2>
+          <p class="docs-lede">Global tokens and page-specific grids adapt to the available content width.</p>
+        </header>
+        <div class="docs-table" role="region" aria-label="Responsive breakpoint guide" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Responsive breakpoint guide</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Range</th>
+                  <th scope="col">Implemented behavior</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Base to 479px</th>
+                  <td>Compact layout with a 16px global gutter. Public navigation uses the drawer.</td>
+                </tr>
+        <tr><th scope="row">480px and above</th><td>Global gutter becomes 20px. Several gallery, dashboard, and grid layouts add columns as space permits.</td></tr>
+        <tr><th scope="row">640px and above</th><td>Global gutter becomes 28px, shared grids use two columns, and heading tokens increase.</td></tr>
+        <tr><th scope="row">768px and above</th><td>Selected services, packages, journal, contact, and client layouts change their grids.</td></tr>
+        <tr><th scope="row">1024px and above</th><td>Full public nav and dashboard sidebars, 40px global gutter, larger headings, and three- or four-column shared grids.</td></tr>
+        <tr><th scope="row">1280px and above</th><td>48px global gutter, wider public navigation, and expanded module layouts.</td></tr>
+        <tr>
+                  <th scope="row">1440px and 1560px</th>
+                  <td>The public header increases navigation spacing at 1440px. Selected admin layouts add room at 1560px. This guide adds the right rail at 1440px.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>This guide offers a drawer below 1100px and a sticky sidebar from 1100px. It switches to dialog search below 768px. These documentation breakpoints are separate from the public header breakpoint.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/css/style.css · shared grid excerpt</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/css/style.css · shared grid excerpt"><code>@media (min-width: 640px) {
+  .grid-2, .grid-3, .grid-4 { --columns: 2; }
+}</code></pre>
+          </div>
+          <p>Use <code>minmax(0, 1fr)</code> and <code>min-width: 0</code> for flexible columns, <code>box-sizing: border-box</code> for control sizing, logical properties for RTL, and natural heights for wrapped text. Give wide tables and code their own overflow region. Stack forms and preserve image ratios as columns narrow.</p>
+      </section>
+
+      <section class="docs-section" id="dark-mode" data-doc-section data-doc-title="Dark Mode" data-doc-keywords="dark theme localStorage prefers-color-scheme aria" aria-labelledby="dark-mode-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="dark-mode-title">Dark Mode</h2>
+          <p class="docs-lede">One browser preference applies to the public site, dashboards, and documentation.</p>
+        </header>
+        <p><code>main.js</code> uses <code>document.documentElement.dataset.theme</code> and stores the explicit choice as <code>evera-theme</code>. Without a saved choice, it follows the OS color scheme. Theme controls use <code>data-theme-toggle</code>. Preferences apply before the stylesheets load and synchronize across tabs on the same origin.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/css/dark-mode.css · selected variables</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/css/dark-mode.css · selected variables"><code>:root[data-theme=&quot;dark&quot;] {
+  color-scheme: dark;
+  <span class="docs-code__token">--color-background</span>: #161416;
+  <span class="docs-code__token">--color-surface</span>: #211d20;
+  <span class="docs-code__token">--color-elevated</span>: #2b2529;
+  <span class="docs-code__token">--color-text</span>: #f8f3ee;
+  <span class="docs-code__token">--color-muted</span>: #c3b8be;
+}</code></pre>
+          </div>
+          <p>Customize dark surfaces in <code>dark-mode.css</code>. The dashboards redraw chart colors when the document theme changes. Check text, icon, border, and focus contrast together after customizing.</p><button class="btn btn-outline" type="button" data-theme-toggle>Try the theme toggle</button>
+      </section>
+
+      <section class="docs-section" id="rtl-support" data-doc-section data-doc-title="RTL Support" data-doc-keywords="rtl right-to-left dir ltr arabic hebrew mirroring direction" aria-labelledby="rtl-support-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="rtl-support-title">RTL Support</h2>
+          <p class="docs-lede">Right-to-left mode mirrors layout while English content remains English.</p>
+        </header>
+        <p><code>main.js</code> sets the root <code>dir</code> attribute and saves the choice under <code>evera-direction</code>. The default is <code>ltr</code>. Use <code>data-direction-toggle</code> to reuse the preference control.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/css/rtl-mode.css · directional icons</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/css/rtl-mode.css · directional icons"><code>[dir=&quot;rtl&quot;] [data-directional] {
+  scale: -1 1;
+}</code></pre>
+          </div>
+          <p>Prefer properties such as <code>padding-inline</code> and <code>inset-inline-start</code>. Sidebars and drawers follow inline start. Directional controls mirror, carousels follow direction, and charts adapt axes or legend and tooltip direction where configured. Tables follow reading order. Keep email addresses and numeric strings readable with <code>dir="ltr"</code> or <code>&lt;bdi&gt;</code> as appropriate.</p>
+          <p>For a translated site, replace the text and set the correct <code>lang</code> separately. The English layouts preserve left-to-right sentence and code order while the interface mirrors.</p><button class="btn btn-outline" type="button" data-direction-toggle>Try the direction toggle</button>
+      </section>
+
+      <section class="docs-section" id="javascript" data-doc-section data-doc-title="JavaScript Functionality" data-doc-keywords="javascript JS main.js dashboard.js DOMContentLoaded hooks carousel countdown copy search events" aria-labelledby="javascript-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="javascript-title">JavaScript Functionality</h2>
+          <p class="docs-lede">The two shared scripts have separate entry points and run where their page markers exist.</p>
+        </header>
+        <dl class="docs-definitions">
+            <div>
+              <dt><code>main.js</code>
+              </dt>
+              <dd><code>initializeHeader()</code> drives public dropdowns and the drawer. <code>initializeGallery()</code> opens the image lightbox. <code>initializeTestimonialCarousel()</code> and <code>initializeEditorialRail()</code> handle carousels.</dd>
+            </div>
+        <div>
+              <dt>Public data and forms</dt>
+              <dd><code>initializeJournalCollection()</code> filters stories. <code>initializeJournalArticle()</code> routes article slugs. <code>initializeContactForm()</code> and <code>initializeAuthentication()</code> validate forms. <code>initializeLaunch()</code> handles the release countdown.</dd>
+            </div>
+        <div>
+              <dt>Documentation</dt>
+              <dd><code>initializeDocumentation()</code> starts the grouped sidebar, active-section tracking, search, copy controls, and back-to-top link. Native disclosure elements keep FAQs and troubleshooting accessible.</dd>
+            </div>
+        <div>
+              <dt><code>dashboard.js</code>
+              </dt>
+              <dd>Admin <code>navigate()</code> and <code>refresh()</code> render modules. <code>calendarMarkup()</code> builds the studio calendar and <code>exportCsv()</code> downloads visible report data. Client <code>render()</code> and <code>scopedData()</code> assemble its own workspace. Search, filters, dialogs, messaging, and notifications use the applicable demo records.</dd>
+            </div>
+          </dl>
+          <p>Follow the existing page and data-attribute guards when extending scripts. Attach behaviors only after confirming each component exists, preserve fallback markup, and render user-controlled strings through text APIs. Keep Dashboard logic separate from public and documentation pages.</p>
+      </section>
+
+      <section class="docs-section" id="admin-dashboard" data-doc-section data-doc-title="Admin Dashboard" data-doc-keywords="admin executive KPI countdown reports analytics calendar invoice CSV alerts notifications gallery" aria-labelledby="admin-dashboard-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="admin-dashboard-title">Admin Dashboard</h2>
+          <p class="docs-lede">Explore the studio operations workspace with fictional records and local actions.</p>
+        </header>
+        <div class="docs-actions"><a class="btn btn-primary" href="../pages/admin-dashboard.html">Open Admin demo</a>
+          </div>
+          <div class="docs-table" role="region" aria-label="Admin dashboard modules" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Admin dashboard modules</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Module</th>
+                  <th scope="col">What to try</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Overview</th>
+                  <td>Use KPI cards, revenue and wedding status charts, the calendar, agenda, alerts, and quick actions.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Wedding Management</th>
+                  <td>Review project detail, status, dates, related records, and planning tasks. Check Client Demo Updates for requests and approvals.</td>
+                </tr>
+        <tr><th scope="row">Client Management</th><td>Search, filter, and maintain fictional contacts and linked weddings.</td></tr>
+        <tr><th scope="row">Bookings</th><td>Track inquiries, consultations, proposals, and confirmations.</td></tr>
+        <tr><th scope="row">Vendor Management</th><td>Manage categories, availability, assignments, and sample vendor details.</td></tr>
+        <tr><th scope="row">Services</th><td>Maintain the demo service catalogue. This workspace does not rewrite the public HTML.</td></tr>
+        <tr><th scope="row">Packages</th><td>Manage the demo package catalogue and associated records.</td></tr>
+        <tr><th scope="row">Decor Management</th><td>Review decor collections, palettes, and styling details.</td></tr>
+        <tr>
+                  <th scope="row">Payments &amp; Invoices</th>
+                  <td>Review invoice totals, balances, due dates, and recorded receipts. Print sample invoices and inspect transaction history.</td>
+                </tr>
+        <tr><th scope="row">Gallery Management</th><td>Browse albums and preview local image selections for the visit.</td></tr>
+        <tr><th scope="row">Blog Management</th><td>Edit or publish fictional editorial records within the demo workspace.</td></tr>
+        <tr><th scope="row">Messages</th><td>Open sample threads and the linked planner conversation. File previews are local to the visit.</td></tr>
+        <tr><th scope="row">Reports &amp; Analytics</th><td>Filter reports by dates and packages. Export CSV using the active in-scope records.</td></tr>
+        <tr><th scope="row">Settings</th><td>Change demo currency display and date formatting or restore the sample records.</td></tr>
+        <tr>
+                  <th scope="row">Logout</th>
+                  <td>Clear the simulated session marker and return to Login.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The sidebar links use hash-based modules. Dashboard search jumps to matching modules or records. Billed revenue, receipts, expenses, balances, and profit are distinct calculations. Booking conversion follows one inquiry cohort. Currency settings change formatting of recorded values.</p>
+      </section>
+
+      <section class="docs-section" id="client-dashboard" data-doc-section data-doc-title="Client Dashboard" data-doc-keywords="client suite wedding countdown date timezone ceremony RSVP planner profile documents budget notifications logout" aria-labelledby="client-dashboard-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="client-dashboard-title">Client Dashboard</h2>
+          <p class="docs-lede">The Wedding Suite follows a fictional couple and one wedding. Its preview shares selected studio data on the same origin.</p>
+        </header>
+        <div class="docs-actions"><a class="btn btn-primary" href="../pages/client-dashboard.html">Open Client demo</a>
+          </div>
+          <div class="docs-table" role="region" aria-label="Client dashboard modules" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Client dashboard modules</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Module</th>
+                  <th scope="col">What to try</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Overview</th>
+                  <td>Review countdown, planning progress, upcoming events, budget, and planner updates.</td>
+                </tr>
+        <tr><th scope="row">My Wedding</th><td>Review confirmed project details, edit personal preferences, and request a studio change.</td></tr>
+        <tr><th scope="row">Planning Checklist</th><td>Track studio and personal tasks and update personal planning progress.</td></tr>
+        <tr><th scope="row">Wedding Timeline</th><td>Browse the wedding calendar and save personal reminders.</td></tr>
+        <tr><th scope="row">Vendors</th><td>Review assigned and shortlisted vendors, save favorites, and send requests.</td></tr>
+        <tr><th scope="row">Decor &amp; Themes</th><td>Browse styling options and send a selection or change request.</td></tr>
+        <tr><th scope="row">Guest List</th><td>Manage fictional guests, RSVPs, invite groups, meals, tables, and quantities.</td></tr>
+        <tr><th scope="row">Budget Tracker</th><td>Compare planned and actual expenses. Studio expenses appear separately from personal entries.</td></tr>
+        <tr><th scope="row">Payments</th><td>Review invoices, milestone balances, recorded receipts, and due dates.</td></tr>
+        <tr><th scope="row">Documents</th><td>Preview and download generated demo documents where available. An unavailable agreement is marked as awaiting upload.</td></tr>
+        <tr><th scope="row">Messages</th><td>View sample threads and exchange local demo messages with the connected studio conversation.</td></tr>
+        <tr><th scope="row">Notifications</th><td>Review categories and mark local notices as read.</td></tr>
+        <tr><th scope="row">My Profile</th><td>Edit local contact preferences and preview a profile image for the visit.</td></tr>
+        <tr><th scope="row">Settings</th><td>Set currency display, date format, ceremony timezone and notification preferences, or reset personal demo records.</td></tr>
+        <tr>
+                  <th scope="row">Logout</th>
+                  <td>Clear the simulated session marker and return to Login.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>The countdown derives its date and ceremony time from the scoped wedding and uses the client time zone setting. When no ceremony time is recorded, the demo uses 15:00. Contract installments and original studio invoice and receipt values remain distinct in the Payments view.</p>
+      </section>
+
+      <section class="docs-section" id="charts-graphs" data-doc-section data-doc-title="Charts &amp; Graphs" data-doc-keywords="chart.js v4.5.1 graphs legend tooltip canvas dataset axis color lazy mount charts" aria-labelledby="charts-graphs-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="charts-graphs-title">Charts &amp; Graphs</h2>
+          <p class="docs-lede">Chart.js 4.5.1 is loaded from the local vendor bundle on the two dashboards.</p>
+        </header>
+        <h3>What each dashboard charts</h3>
+          <dl class="docs-definitions">
+            <div>
+              <dt>Admin</dt>
+              <dd>Revenue Performance, Wedding Status, Monthly Wedding Bookings, Package Performance, Lead Conversion, Payment Collection, Expense Breakdown, Vendor Allocation, Client Acquisition, and overview KPI sparklines.</dd>
+            </div>
+        <div>
+              <dt>Client</dt>
+              <dd>Budget Allocation, Estimated vs. Actual Expenses, Cumulative Expenses, RSVP Status, and Guest Groups.</dd>
+            </div>
+          </dl>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/js/dashboard.js · from clearCharts</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/js/dashboard.js · from clearCharts"><code>for (const chart of chartInstances.values()) chart.destroy();
+chartInstances.clear();
+chartSpecs.clear();</code></pre>
+          </div>
+          <p>Admin <code>initializeChart()</code> builds a Chart.js instance from a registered specification. <code>mountCharts()</code> observes canvases near the viewport and <code>clearCharts()</code> destroys the previous view. Client <code>drawChart()</code> uses specifications prepared by <code>budgetCharts()</code> and <code>guestCharts()</code>. CSS supplies responsive chart containers.</p>
+          <p>Edit the records or builders such as <code>revenueChart()</code> to change series values. Keep label arrays and datasets aligned. Admin <code>themeCharts()</code> and client <code>recolorCharts()</code> refresh the chart presentation after theme or direction changes. Legends and summaries use the dashboard markup, while the library renders available tooltips.</p>
+          <p>Keep the local bundle and its MIT notice together. <a href="https://www.chartjs.org/docs/latest/">Chart.js documentation</a>.</p>
+      </section>
+
+      <section class="docs-section" id="dashboard-data" data-doc-section data-doc-title="Dashboard Data" data-doc-keywords="local storage seed reseed scope CL-001 W-001 filtering test data demo reset" aria-labelledby="dashboard-data-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="dashboard-data-title">Dashboard Data</h2>
+          <p class="docs-lede">Demo records stay in browser storage on the current origin.</p>
+        </header>
+        <div class="docs-code">
+            <div class="docs-code__bar"><span>assets/js/dashboard.js · local records</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="assets/js/dashboard.js · local records"><code>const storageKey = 'evera-admin-demo-v1';
+const clientKey = 'evera-client-demo-v1';
+const clientScope = { client:'CL-001', wedding:'W-001' };</code></pre>
+          </div>
+          <dl class="docs-definitions">
+            <div>
+              <dt>Planner managed</dt>
+              <dd>Wedding dates and confirmed project details, studio tasks and appointments, studio expenses, invoices, and recorded payments come from Admin records.</dd>
+            </div>
+        <div>
+              <dt>Client editable</dt>
+              <dd>The client owns its local personal notes, checklist items, reminders, guest records, budget entries, and profile choices. Client requests are reflected in the linked demo.</dd>
+            </div>
+        <div>
+              <dt>Changing seed data</dt>
+              <dd>Edit <code>seed()</code> or client <code>initialState()</code>. Keep unique IDs and references consistent across clients, projects, bookings, vendors, packages, invoices, and receipts. Calculate totals from source records and retest both dashboards.</dd>
+            </div>
+        <div>
+              <dt>Reset and storage</dt>
+              <dd>Existing browser data can mask seed edits. Use Settings to reset the appropriate demo. Client reset restores personal records and leaves the Admin studio dataset in place. Serve both dashboards on the same origin.</dd>
+            </div>
+          </dl>
+          <aside class="docs-note"><strong>Use fictional details</strong>
+            <p>Browser storage and the fixed client filter are for preview. Production requires a database and server-side authorization scoped to each client and wedding.</p>
+          </aside>
+      </section>
+
+      <section class="docs-section" id="messaging" data-doc-section data-doc-title="Messaging Functionality" data-doc-keywords="chat inbox attachment planner message shared threads" aria-labelledby="messaging-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="messaging-title">Messaging Functionality</h2>
+          <p class="docs-lede">The demonstration can share one local planner conversation between the two dashboards.</p>
+        </header>
+        <p>The supplied client scope maps its planner thread to a matching studio conversation. Messages and read states use browser data. The remaining client threads use sample content. File and profile image previews are temporary to the current visit.</p>
+          <p>For production, provide authenticated conversation membership, reliable delivery, private attachment storage, and retention and deletion controls. A server must validate which participant can see or change each record.</p>
+      </section>
+
+      <section class="docs-section" id="permissions" data-doc-section data-doc-title="Authentication &amp; Permissions" data-doc-keywords="authentication login register authorization RBAC secure cookies hashing roles OAuth demo bypass" aria-labelledby="permissions-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="permissions-title">Authentication &amp; Permissions</h2>
+          <p class="docs-lede">Dashboard previews use simulated sessions and fictional records.</p>
+        </header>
+        <p>Connect sign-in, registration, and password recovery to a secure backend. Store passwords only with appropriate server-side hashing. Use email verification, expiring single-use reset tokens, rate limiting, HTTPS, secure session cookies, and server-side role checks. Restrict administrator access and enforce per-wedding permissions for clients.</p>
+          <p>The preview links in Login and the public navigation can open the static dashboard shells directly. Replace those entry points with guarded routes and enforce permission checks on every production API. A <code>noindex</code> directive and browser filtering do not restrict access.</p>
+          <p>Keep OAuth credentials and provider secrets on the server. Logout should invalidate the actual session when connected.</p>
+      </section>
+
+      <section class="docs-section" id="contact-forms" data-doc-section data-doc-title="Contact Forms" data-doc-keywords="contact endpoint data-contact-endpoint POST multipart consent CORS Formspree Netlify Forms consultation validation" aria-labelledby="contact-forms-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="contact-forms-title">Contact Forms</h2>
+          <p class="docs-lede">The Contact and consultation inquiry share one form. It validates locally and can post to a configured endpoint.</p>
+        </header>
+        <p><span class="docs-status docs-status--requires-configuration">Requires Configuration</span> In <code>pages/contact.html</code>, set <code>data-contact-endpoint</code> on the inquiry form to your real HTTPS endpoint. Its empty default shows demo feedback and keeps input on the page.</p>
+          <p><code>initializeContactForm()</code> sends a multipart POST using <code>FormData</code> and accepts a successful 2xx response. It does not follow redirects. Selected services or enhancements are repeated fields. Package query parameters use allowlisted choices and remain editable.</p>
+          <ol>
+            <li>Implement HTTPS and server-side validation, spam controls, and consent handling. Keep secrets on the server.</li>
+            <li>Allow the actual website origin with CORS if the endpoint is hosted separately. Confirm that the provider supports the request and response expected by the script.</li>
+            <li>Submit a fictional test inquiry in staging and verify the server receipt and error state. Configure a compatible forms service or your own endpoint. Netlify Forms or another service may need a different form contract.</li>
+          </ol>
+      </section>
+
+      <section class="docs-section" id="newsletter" data-doc-section data-doc-title="Newsletter Integration" data-doc-keywords="email newsletter subscription notify Mailchimp coming soon signup" aria-labelledby="newsletter-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="newsletter-title">Newsletter Integration</h2>
+          <p class="docs-lede">The Wedding Journal validates email format on the page.</p>
+        </header>
+        <p><span class="docs-status docs-status--frontend-demo">Frontend Demo</span> <code>pages/blog.html</code> and <code>initializeJournalNewsletter()</code> display preview feedback. A mailing-list provider or API must handle consent, subscriptions, and unsubscribe requests in production.</p>
+          <p><span class="docs-status docs-status--not-included">Not Included</span> Coming Soon has no signup form. Add one only after you configure a destination, consent copy, real submission feedback, and a privacy policy. A service such as Mailchimp can be integrated through a server or its supported hosted form.</p>
+      </section>
+
+      <section class="docs-section" id="google-maps" data-doc-section data-doc-title="Google Maps" data-doc-keywords="maps Google directions iframe address data-map-embed data-map-directions" aria-labelledby="google-maps-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="google-maps-title">Google Maps</h2>
+          <p class="docs-lede">The Contact page supports click-to-load map embeds and separate directions links.</p>
+        </header>
+        <p><span class="docs-status docs-status--requires-configuration">Requires Configuration</span> Add HTTPS URLs to <code>data-map-embed</code> and <code>data-map-directions</code> on the studio location section in <code>pages/contact.html</code>. The bundled values are empty. <code>initializeContactMap()</code> creates the iframe after the visitor activates Load Studio Map.</p>
+          <p>Verify the address, allowed origins, and embed policy with your chosen provider. Use the provider’s embed URL for the frame and the public directions URL for the directions link. Test both separately.</p>
+      </section>
+
+      <section class="docs-section" id="payment-gateway" data-doc-section data-doc-title="Payment Gateway" data-doc-keywords="Stripe PayPal payment sandbox checkout charge invoice webhook secret" aria-labelledby="payment-gateway-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="payment-gateway-title">Payment Gateway</h2>
+          <p class="docs-lede">Dashboards show invoices, recorded receipts, and client installments for demonstration.</p>
+        </header>
+        <p><span class="docs-status docs-status--requires-backend">Requires Backend</span> <code>assets/js/dashboard.js</code> derives balances from fictional records. It does not charge cards, collect funds, or reconcile transactions with a provider.</p>
+          <p>For production, integrate a payment service such as Stripe or PayPal on the server. Create payment sessions from verified invoice data, verify provider webhooks, reconcile records, and keep credentials out of HTML and JavaScript.</p>
+          <p>Use server-side authorization for all invoice reads, payment requests, and receipt downloads.</p>
+      </section>
+
+      <section class="docs-section" id="social-auth" data-doc-section data-doc-title="Social Authentication" data-doc-keywords="social provider OAuth OpenID Google Apple identity callback login" aria-labelledby="social-auth-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="social-auth-title">Social Authentication</h2>
+          <p class="docs-lede">Google and Apple controls on the account pages open local demonstration dialogs.</p>
+        </header>
+        <p><span class="docs-status docs-status--frontend-demo">Frontend Demo</span> <code>pages/login.html</code> and <code>pages/register.html</code> use <code>initializeAuthentication()</code>. Register your production origins and callback URLs, configure your provider clients, and enforce OAuth or OpenID Connect validation and sessions through your identity backend.</p>
+          <p>Review each provider’s approved controls and asset rules before distribution. <a href="https://developers.google.com/identity/branding-guidelines">Google Identity branding</a> · <a href="https://developer.apple.com/design/human-interface-guidelines/sign-in-with-apple">Sign in with Apple guidance</a>.</p>
+      </section>
+
+      <section class="docs-section" id="backend" data-doc-section data-doc-title="Backend Integration" data-doc-keywords="backend API database status not included integrations staging calendar document storage public blog CMS" aria-labelledby="backend-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="backend-title">Backend Integration</h2>
+          <p class="docs-lede">The static template provides reference interfaces for real services.</p>
+        </header>
+        <div class="docs-table" role="region" aria-label="Backend and integration status" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Backend and integration status</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Integration</th>
+                  <th scope="col">Status</th>
+                  <th scope="col">Production work and files</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Core theme, direction, and guide search</th>
+                  <td><span class="docs-status docs-status--implemented">Implemented</span>
+                  </td>
+                  <td>Shared browser controls in <code>main.js</code>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Account identity</th>
+                  <td><span class="docs-status docs-status--frontend-demo">Frontend Demo</span>
+                  </td>
+                  <td>Connect login, register, and password recovery in <code>pages/</code> to server sessions and verified email.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Bookings, records, and permissions</th>
+                  <td><span class="docs-status docs-status--requires-backend">Requires Backend</span>
+                  </td>
+                  <td>Replace the records and action handlers in <code>dashboard.js</code> with authorized APIs and a database.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Planner messaging</th>
+                  <td><span class="docs-status docs-status--requires-backend">Requires Backend</span>
+                  </td>
+                  <td>Replace local threads in <code>dashboard.js</code> with secured delivery and conversation storage.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Document uploads and access</th>
+                  <td><span class="docs-status docs-status--requires-backend">Requires Backend</span>
+                  </td>
+                  <td>The dashboards provide local previews and generated sample downloads. Connect private storage and enforce per-file authorization.</td>
+                </tr>
+        <tr>
+                  <th scope="row">External calendar sync</th>
+                  <td><span class="docs-status docs-status--not-included">Not Included</span>
+                  </td>
+                  <td>The internal demo calendar works locally. Connect your calendar provider if synchronization is needed.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Public blog publication</th>
+                  <td><span class="docs-status docs-status--frontend-demo">Frontend Demo</span>
+                  </td>
+                  <td>Admin publication affects demo records, while the public Journal reads its own <code>journalArticles</code> collection in <code>main.js</code>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Keep API keys and environment secrets outside the public directory. Validate all requests on the server, set appropriate access and retention policies, and verify a separate staging deployment before connecting production data.</p>
+      </section>
+
+      <section class="docs-section" id="local-development" data-doc-section data-doc-title="Local Development" data-doc-keywords="local HTTP localhost port 8000 static server origin DevTools" aria-labelledby="local-development-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="local-development-title">Local Development</h2>
+          <p class="docs-lede">Preview the full folder over HTTP, ideally using the same local origin for every page.</p>
+        </header>
+        <p>Run a static server from the folder that holds <code>index.html</code>. Use the project root as the serving directory. If port 8000 is busy, use another port and open that address for both dashboards.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>Optional local server command</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="Optional local server command"><code>python -m http.server 8000</code></pre>
+          </div>
+          <p>Use browser DevTools to confirm CSS, font, image, and script requests succeed. Keep API and map values empty when demonstrating with fictional data. Browser storage is scoped by protocol, host, and port.</p>
+      </section>
+
+      <section class="docs-section" id="hosting-deployment" data-doc-section data-doc-title="Hosting &amp; Deployment" data-doc-keywords="static hosting shared hosting Netlify Vercel GitHub Pages custom domain HTTPS upload deploy publish subdirectory" aria-labelledby="hosting-deployment-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="hosting-deployment-title">Hosting &amp; Deployment</h2>
+          <p class="docs-lede">Deploy the existing file tree without a build step. No hosting platform is configured in the checkout.</p>
+        </header>
+        <ol>
+            <li>Choose a publish directory containing <code>index.html</code>, <code>pages/</code>, <code>assets/</code>, and <code>documentation/</code>. Include <code>README.md</code> if you want its documentation link to work on the host.</li>
+            <li>Upload or publish the verified directory. Avoid flattening paths or introducing a single-page-app catch-all. When deploying under a subdirectory, keep the directory structure and use relative links.</li>
+            <li>Attach the intended domain and enable HTTPS through the host. Replace demo identity, metadata and policy copy. Add production services on a server or connected API when needed.</li>
+            <li>Check the homepage, CSS and JavaScript, images and fonts, internal links, documentation, Dark Mode, RTL, and dashboard preview routes. Test a nonexistent nested URL and confirm the HTTP status.</li>
+          </ol>
+          <div class="docs-table" role="region" aria-label="Static hosting choices" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Static hosting choices</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Host</th>
+                  <th scope="col">Publish approach</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Shared hosting</th>
+                  <td>Upload the contents into the configured document root or subdirectory. Ask the host about custom error documents and HTTPS.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Netlify</th>
+                  <td>Deploy the static publish folder by upload or repository connection. <a href="https://docs.netlify.com/deploy/create-deploys/">Netlify deployment guide</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">GitHub Pages</th>
+                  <td>Select the publishing source and keep relative paths for a project site. <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site">GitHub Pages publishing source</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Vercel</th>
+                  <td>Deploy the static project with the appropriate root selected. Review host routing before adding a custom fallback. <a href="https://vercel.com/docs/deployments">Vercel deployment guide</a>.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <aside class="docs-note"><strong>Production data</strong>
+            <p>HTML hosting serves the preview. Real identity, payments, messages, document storage, and secure business records require separately deployed backend services.</p>
+          </aside>
+      </section>
+
+      <section class="docs-section" id="custom-404" data-doc-section data-doc-title="Custom 404 Configuration" data-doc-keywords="not found error nested path subdirectory deployment base href HTTP status 404 broken URL rewrite" aria-labelledby="custom-404-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="custom-404-title">Custom 404 Configuration</h2>
+          <p class="docs-lede">Opening the designed template directly previews its layout. The host must handle missing URLs.</p>
+        </header>
+        <p>Configure the selected host to serve <code>pages/404.html</code> or its required deployment copy for missing routes, keep the original requested URL, and return HTTP 404. Platform-specific redirect and rewrite files are absent because a host has not been selected.</p>
+          <p>Insert the appropriate base element in the deployed error document before its relative scripts and styles. Root deployment uses <code>/pages/</code>. A subdirectory deployment uses its real prefix plus <code>/pages/</code>. Preserve the trailing slash so the error page’s images, CSS, script and recovery links resolve at any depth.</p>
+          <div class="docs-code">
+            <div class="docs-code__bar"><span>Subdirectory 404 base example</span><button class="btn docs-copy" type="button" data-doc-copy hidden>Copy</button>
+            </div>
+            <pre tabindex="0" aria-label="Subdirectory 404 base example"><code>&lt;base href=&quot;/your-site/pages/&quot;&gt;</code></pre>
+          </div>
+          <div class="docs-table" role="region" aria-label="Relative utility-page paths" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Relative utility-page paths</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Linking file</th>
+                  <th scope="col">404 link</th>
+                  <th scope="col">Coming Soon link</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Root <code>index.html</code>
+                  </th>
+                  <td><code>pages/404.html</code>
+                  </td>
+                  <td><code>pages/coming-soon.html</code>
+                  </td>
+                </tr>
+        <tr><th scope="row">An HTML file in <code>pages/</code></th><td><code>404.html</code></td><td><code>coming-soon.html</code></td></tr>
+        <tr>
+                  <th scope="row"><code>documentation/index.html</code>
+                  </th>
+                  <td><code>../pages/404.html</code>
+                  </td>
+                  <td><code>../pages/coming-soon.html</code>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Verify a missing path several levels deep returns 404 without redirecting to a successful page. Confirm local asset requests and follow the recovery buttons from that response.</p>
+          <p>Use the instructions for the host you choose. <a href="https://docs.netlify.com/manage/routing/redirects/redirect-options/">Netlify routing</a> · <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/creating-a-custom-404-page-for-your-github-pages-site">GitHub Pages custom 404</a> · <a href="https://vercel.com/docs/project-configuration">Vercel project configuration</a>.</p>
+      </section>
+
+      <section class="docs-section" id="seo" data-doc-section data-doc-title="SEO Configuration" data-doc-keywords="SEO sitemap.xml robots.txt canonical search engine og Open Graph JSON-LD metadata noindex schema" aria-labelledby="seo-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="seo-title">SEO Configuration</h2>
+          <p class="docs-lede">Replace sample search and social metadata with verified production content.</p>
+        </header>
+        <p>The site uses unique titles, public-page descriptions, semantic headings, alternative text, and Open Graph data on the main public templates. JSON-LD appears on Home Page 1, Home Page 2, Services, Packages, and Contact. The Journal updates article metadata in JavaScript. Replace example business details with your verified name, domain, location, and services.</p>
+          <p>The checkout has no canonical link tags, <code>sitemap.xml</code>, or <code>robots.txt</code>. Add reviewed canonical URLs, absolute published social image URLs, and a sitemap and crawl policy after choosing the production domain. Include only public, canonical routes in the sitemap.</p>
+          <p>Account pages, dashboard previews, 404, and Coming Soon use <code>noindex</code>. Keep private workspaces behind server authorization. <code>noindex</code> controls indexing and provides no access control.</p>
+      </section>
+
+      <section class="docs-section" id="performance" data-doc-section data-doc-title="Performance Optimization" data-doc-keywords="Lighthouse LCP CLS INP compression performance loading speed lazy font preload" aria-labelledby="performance-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="performance-title">Performance Optimization</h2>
+          <p class="docs-lede">The template keeps browser dependencies and layout shifts small by default.</p>
+        </header>
+        <ul>
+            <li>Use the locally bundled WOFF2 fonts and keep relevant preloads and <code>font-display: swap</code>.</li>
+            <li>Use WebP variants, image dimensions, eager loading for the main visual, and lazy loading for offscreen media.</li>
+            <li>Keep the shared stylesheets and early theme bootstrap. Dashboard pages defer Chart.js and <code>dashboard.js</code>.</li>
+            <li>Review near-viewport chart mounting, dispose charts on module changes, and honor reduced-motion preferences.</li>
+          </ul>
+          <div class="docs-table" role="region" aria-label="Suggested performance targets" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Suggested performance targets</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Measure</th>
+                  <th scope="col">Target</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Lighthouse Performance</th>
+                  <td>90 or higher in a representative audit</td>
+                </tr>
+        <tr><th scope="row">Largest Contentful Paint (LCP)</th><td>2.5 seconds or less</td></tr>
+        <tr><th scope="row">Cumulative Layout Shift (CLS)</th><td>0.1 or less</td></tr>
+        <tr>
+                  <th scope="row">Interaction to Next Paint (INP)</th>
+                  <td>200 milliseconds or less</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>These are targets. Measure the production build with representative devices, content, and network conditions. Core Web Vitals targets are assessed at the 75th percentile when field data is available. <a href="https://web.dev/articles/vitals">Core Web Vitals guidance</a>.</p>
+      </section>
+
+      <section class="docs-section" id="accessibility" data-doc-section data-doc-title="Accessibility" data-doc-keywords="accessibility WCAG AA keyboard contrast readable screen reader reduced motion 44px focus" aria-labelledby="accessibility-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="accessibility-title">Accessibility</h2>
+          <p class="docs-lede">The target is WCAG 2.1 AA. A formal conformance audit is separate from template testing.</p>
+        </header>
+        <ul>
+            <li>Use semantic landmarks, one clear page H1, ordered headings, descriptive links, and field labels.</li>
+            <li>Preserve visible focus, keyboard disclosure and dialog handling, and compact 44px targets on interface controls.</li>
+            <li>Keep meaningful alt text, live validation feedback, readable chart summaries, and enough text and control contrast in both themes.</li>
+            <li>Respect reduced-motion settings and test normal and RTL reading order. Review layout at 320px, zoom, and keyboard-only access.</li>
+          </ul>
+          <p>Run keyboard and assistive-technology checks after changing content, contrast, chart data, or form workflows. <a href="https://www.w3.org/TR/WCAG21/">WCAG 2.1 reference</a>.</p>
+      </section>
+
+      <section class="docs-section" id="troubleshooting" data-doc-section data-doc-title="Troubleshooting" data-doc-keywords="help debug fix console issues CSS not loading broken images charts 404 overflow dark mode RTL countdown" aria-labelledby="troubleshooting-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="troubleshooting-title">Troubleshooting</h2>
+          <p class="docs-lede">Search a symptom from the header or expand a case below. These disclosures work with JavaScript disabled.</p>
+        </header>
+        <details class="docs-disclosure" id="troubleshooting-css-does-not-load" tabindex="-1">
+            <summary><bdi>CSS does not load</bdi>
+            </summary>
+            <div>
+              <p>The host may be serving from the wrong root. Inspect the failing stylesheet request, restore the folder tree, and verify <code>assets/css/style.css</code> loads with HTTP 200. Reload and confirm the typography and spacing.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-images-are-missing" tabindex="-1">
+            <summary><bdi>Images are missing</bdi>
+            </summary>
+            <div>
+              <p>The path, letter case, or <code>srcset</code> candidate may be wrong. Check the Network panel, compare names with <code>assets/images/</code>, and verify the replacement at narrow and wide widths.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-javascript-does-not-run" tabindex="-1">
+            <summary><bdi>JavaScript does not run</bdi>
+            </summary>
+            <div>
+              <p>Check the first Console error and the request for <code>assets/js/main.js</code>. Ensure the script appears once and has the correct relative path. Reload and test a theme control.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-a-relative-link-opens-the-wrong-path" tabindex="-1">
+            <summary><bdi>A relative link opens the wrong path</bdi>
+            </summary>
+            <div>
+              <p>Resolve the link from the source file. Use <code>pages/</code> from root and <code>../pages/</code> from documentation. For nested custom error responses, check the deployed <code>base</code> element.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-dark-mode-does-not-persist" tabindex="-1">
+            <summary><bdi>Dark Mode does not persist</bdi>
+            </summary>
+            <div>
+              <p>Pages may be served from different origins or storage may be blocked. Use the same protocol, host, and port. Toggle and reload, then inspect <code>evera-theme</code> in DevTools.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-the-rtl-layout-is-uneven" tabindex="-1">
+            <summary><bdi>The RTL layout is uneven</bdi>
+            </summary>
+            <div>
+              <p>Check the root <code>dir</code>, identify the first physical left or right property, and switch it to a logical alternative where appropriate. Verify both modes and keep code, images, and numeric strings readable.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-mobile-navigation-does-not-open" tabindex="-1">
+            <summary><bdi>Mobile navigation does not open</bdi>
+            </summary>
+            <div>
+              <p>Confirm <code>main.js</code> loads, each control targets an existing unique ID, and native dialogs are available. Try Tab, Enter, and Escape at a small viewport.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-charts-are-blank" tabindex="-1">
+            <summary><bdi>Charts are blank</bdi>
+            </summary>
+            <div>
+              <p>Verify <code>chart.umd.min.js</code> loads before deferred <code>dashboard.js</code>. Open a dashboard, visit the appropriate module, and scroll the chart near the viewport. Verify <code>window.Chart</code> and check dataset and label lengths.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-dashboard-data-does-not-update" tabindex="-1">
+            <summary><bdi>Dashboard data does not update</bdi>
+            </summary>
+            <div>
+              <p>Both demos must share an origin. Check the fixed client and wedding IDs, review the right versioned storage key, and use the matching Settings reset to check seed changes. Reset replaces the applicable local demo records.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-the-consultation-form-does-not-submit" tabindex="-1">
+            <summary><bdi>The consultation form does not submit</bdi>
+            </summary>
+            <div>
+              <p>Check <code>data-contact-endpoint</code> on <code>pages/contact.html</code>, field errors, CORS, and the HTTPS response. Inspect the multipart request and confirm the endpoint returns 2xx without a redirect.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-sign-in-cannot-create-a-session" tabindex="-1">
+            <summary><bdi>Sign-in cannot create a session</bdi>
+            </summary>
+            <div>
+              <p>The bundled form only validates and demonstrates interaction. In a connected build, inspect the auth response, session cookie, callback URL, and server authorization. Confirm a guarded route denies unauthenticated requests.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-the-countdown-is-missing-or-frozen" tabindex="-1">
+            <summary><bdi>The countdown is missing or frozen</bdi>
+            </summary>
+            <div>
+              <p>Check <code>data-launch-at</code> for a real future time with seconds and a timezone offset or <code>Z</code>. Confirm the device clock and compare a visible-tab tick. The client countdown instead uses the studio ceremony and client timezone.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-a-missing-url-shows-the-host-error-page" tabindex="-1">
+            <summary><bdi>A missing URL shows the host error page</bdi>
+            </summary>
+            <div>
+              <p>Configure the host’s 404 serving rule and error document base path. Request a deeply nested invalid URL, check that it returns 404, then load a recovery link.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="troubleshooting-the-page-scrolls-horizontally" tabindex="-1">
+            <summary><bdi>The page scrolls horizontally</bdi>
+            </summary>
+            <div>
+              <p>Inspect the first element exceeding its container. Wrap long text, change fixed widths to flexible sizing, use <code>min-width: 0</code>, and keep any wide tables or code inside their own scroll region. Retest at 320px.</p>
+            </div>
+          </details>
+      </section>
+
+      <section class="docs-section" id="faq" data-doc-section data-doc-title="Frequently Asked Questions" data-doc-keywords="FAQ questions install color Node brand login payment database documentation help" aria-labelledby="faq-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="faq-title">Frequently Asked Questions</h2>
+          <p class="docs-lede">Answers to common setup, design, integration, and deployment questions.</p>
+        </header>
+        <details class="docs-disclosure" id="faq-how-do-i-install-the-template" tabindex="-1">
+            <summary><bdi>How do I install the template?</bdi>
+            </summary>
+            <div>
+              <p>Extract the folder, open the root in your editor, and run a local static server.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-does-the-template-require-node-js" tabindex="-1">
+            <summary><bdi>Does the template require Node.js?</bdi>
+            </summary>
+            <div>
+              <p>No. The bundled HTML, CSS, and browser JavaScript use no package or build step.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-change-the-brand-name" tabindex="-1">
+            <summary><bdi>How do I change the brand name?</bdi>
+            </summary>
+            <div>
+              <p>Replace the wordmark, visible names, page titles, footer, metadata, and corresponding documentation references.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-change-the-website-colors" tabindex="-1">
+            <summary><bdi>How do I change the website colors?</bdi>
+            </summary>
+            <div>
+              <p>Edit the root brand and semantic tokens in style.css and review the dark overrides in dark-mode.css.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-replace-wedding-photographs" tabindex="-1">
+            <summary><bdi>How do I replace wedding photographs?</bdi>
+            </summary>
+            <div>
+              <p>Replace the files or update src and srcset, match width and height to the new files, and update the alternative text.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-customize-the-header" tabindex="-1">
+            <summary><bdi>How do I customize the header?</bdi>
+            </summary>
+            <div>
+              <p>Edit the matching public header markup across the eight public pages. Keep dropdown IDs, disclosure attributes, and mobile drawer anchors consistent.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-enable-dark-mode" tabindex="-1">
+            <summary><bdi>How do I enable Dark Mode?</bdi>
+            </summary>
+            <div>
+              <p>Use the theme icon. The choice is saved for the current browser origin.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-does-the-template-support-rtl" tabindex="-1">
+            <summary><bdi>Does the template support RTL?</bdi>
+            </summary>
+            <div>
+              <p>Yes. Toggle the direction control to mirror the layout. Supply translated content and the appropriate language separately.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-are-the-dashboards-connected-to-a-database" tabindex="-1">
+            <summary><bdi>Are the dashboards connected to a database?</bdi>
+            </summary>
+            <div>
+              <p>The demonstration uses fictional records in local browser storage. Production requires a database and authorized server routes.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-does-the-login-page-provide-real-authentication" tabindex="-1">
+            <summary><bdi>Does the Login page provide real authentication?</bdi>
+            </summary>
+            <div>
+              <p>It shows form and provider behavior locally. Connect and protect the account and dashboard routes through an actual identity backend.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-can-clients-make-real-payments" tabindex="-1">
+            <summary><bdi>Can clients make real payments?</bdi>
+            </summary>
+            <div>
+              <p>The demo displays sample invoices and installments. Integrate a verified payment gateway and server reconciliation to take payments.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-connect-the-contact-form" tabindex="-1">
+            <summary><bdi>How do I connect the contact form?</bdi>
+            </summary>
+            <div>
+              <p>Set the HTTPS endpoint on the inquiry form. Accept multipart POST data and return a 2xx response. Configure CORS for a separate origin.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-configure-the-coming-soon-countdown" tabindex="-1">
+            <summary><bdi>How do I configure the Coming Soon countdown?</bdi>
+            </summary>
+            <div>
+              <p>Set data-launch-at to the actual date and time, including seconds and a Z or explicit timezone offset.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-deploy-the-website" tabindex="-1">
+            <summary><bdi>How do I deploy the website?</bdi>
+            </summary>
+            <div>
+              <p>Publish the full static folder, keep its structure intact, configure the chosen domain and HTTPS, and verify the deployed assets and links.</p>
+            </div>
+          </details>
+          <details class="docs-disclosure" id="faq-how-do-i-configure-the-custom-404-page" tabindex="-1">
+            <summary><bdi>How do I configure the custom 404 page?</bdi>
+            </summary>
+            <div>
+              <p>Set the host to serve the 404 template with HTTP 404 and set the deployed HTML base for the site’s root or subdirectory.</p>
+            </div>
+          </details>
+      </section>
+
+      <section class="docs-section" id="credits" data-doc-section data-doc-title="Credits &amp; Licenses" data-doc-keywords="credit license copyright ISC MIT OFL SIL Lucide Feather Tabler Chart.js providers photo commercial redistribution" aria-labelledby="credits-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="credits-title">Credits &amp; Licenses</h2>
+          <p class="docs-lede">Third-party notices apply to their respective files. The template’s own license still needs to be supplied.</p>
+        </header>
+        <div class="docs-table" role="region" aria-label="Credits and license notices" tabindex="0">
+            <table>
+              <caption class="visually-hidden">Credits and license notices</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Resource</th>
+                  <th scope="col">License or status</th>
+                  <th scope="col">Usage and reference</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">Cormorant Garamond and Jost</th>
+                  <td>SIL OFL 1.1. Specific font builds are not stated in the notices.</td>
+                  <td>Locally hosted heading and body fonts. Retain the copyright and license notices when redistributing. <a href="../assets/css/font-licenses.txt">Bundled notices</a> · <a href="https://fonts.google.com/specimen/Cormorant+Garamond">Cormorant Garamond</a> · <a href="https://fonts.google.com/specimen/Jost">Jost</a> · <a href="https://openfontlicense.org/open-font-license-official-text/">OFL text</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Lucide and Feather-derived paths</th>
+                  <td>Lucide ISC and Feather MIT. No package version is declared for the embedded paths.</td>
+                  <td>Public, account, utility, dashboard, and documentation interface icons. Preserve the applicable notices in <code>style.css</code>. <a href="https://lucide.dev/license">Lucide license</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Tabler Icons</th>
+                  <td>MIT. No package version is declared for the embedded paths.</td>
+                  <td>Public footer social marks. Preserve the notice in <code>style.css</code>. <a href="https://github.com/tabler/tabler-icons/blob/main/LICENSE">Tabler license</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Chart.js 4.5.1</th>
+                  <td>MIT</td>
+                  <td>Locally vendored dashboard charts. Keep the MIT notice with redistributed copies. <a href="../assets/js/vendor/chart-license.md">Bundled license</a> · <a href="https://github.com/chartjs/Chart.js/blob/v4.5.1/LICENSE.md">Versioned upstream license</a>.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Google and Apple provider marks</th>
+                  <td>Follow each provider’s applicable brand rules. Redistribution terms are not recorded in this checkout.</td>
+                  <td>Local account demo controls. Confirm approved use with the official provider branding references under Social Authentication.</td>
+                </tr>
+        <tr>
+                  <th scope="row">Wedding photography</th>
+                  <td>Confirm commercial distribution permissions per image.</td>
+                  <td>The documentation records the ImageGen provenance for the two utility-page photographs. The wider asset set requires an owner-approved provenance and rights review.</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Before distribution, supply the template license and check rights for the logo, photography, and provider marks. The bundled code notices are not a template-wide license.</p>
+      </section>
+
+      <section class="docs-section" id="changelog" data-doc-section data-doc-title="Changelog" data-doc-keywords="release notes version 1.0.0 initial publication date" aria-labelledby="changelog-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="changelog-title">Changelog</h2>
+          <p class="docs-lede">Version 1.0.0 is the initial version for this handover. The publication date is pending.</p>
+        </header>
+        <div class="docs-timeline"><span class="docs-release">1.0.0</span>
+            <h3>Initial release</h3>
+            <ul>
+              <li>Two distinct homepages and the wedding site catalogue, Journal, and consultation flow.</li>
+              <li>Shared typography, Dark Mode, RTL, responsive layout, and account interface demos.</li>
+              <li>Admin and Client Dashboard previews with charts and browser data.</li>
+              <li>Custom 404 and Coming Soon pages, this documentation, and the README.</li>
+            </ul>
+          </div>
+      </section>
+
+      <section class="docs-section" id="support" data-doc-section data-doc-title="Support Information" data-doc-keywords="support contact email bug issue report screenshot reproduction help" aria-labelledby="support-title" tabindex="-1">
+        <header class="docs-section__heading">
+          <h2 id="support-title">Support Information</h2>
+          <p class="docs-lede">Add the owner’s verified support contact before distributing the template.</p>
+        </header>
+        <p>For a layout, link, script, browser, installation, or documentation issue, collect the page name and URL, browser version, operating system or device, viewport width, and theme and direction settings.</p>
+          <p>Describe the steps, expected behavior, and actual behavior. Attach a screenshot or the first relevant console error if it helps. Remove personal details, credentials, and tokens from screenshots or reports.</p><a class="btn btn-outline" href="../README.md">Open README</a>
+      </section>
+
+      <footer class="docs-footer">
+        <a href="../README.md">Read the README</a>
+        <a class="btn btn-outline docs-top-link" href="#documentation-top" data-doc-top><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-7 7 7-7 7 7"/></svg><span>Back to top</span></a>
+      </footer>
+    </main>
+
+    <aside class="docs-toc" aria-label="Section outline">
+      <nav aria-label="On this page">
+        <p class="docs-toc__label">On this page</p>
+        <p class="docs-toc__title" data-doc-toc-title>Getting started</p>
+        <ul role="list" data-doc-toc>
+              <li><a href="#introduction">Introduction</a></li>
+              <li><a href="#template-features">Template Features</a></li>
+              <li><a href="#system-requirements">System Requirements</a></li>
+              <li><a href="#folder-structure">Folder Structure</a></li>
+              <li><a href="#installation">Installation Guide</a></li>
+              <li><a href="#quick-start">Quick Start</a></li>
+        </ul>
+      </nav>
+    </aside>
+  </div>
+
+  <dialog class="docs-dialog docs-menu" id="docs-menu" aria-labelledby="docs-menu-title" data-doc-menu>
+    <header class="docs-dialog__head">
+      <h2 id="docs-menu-title">Documentation menu</h2>
+      <button class="btn btn-icon" type="button" aria-label="Close documentation menu" data-doc-close><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
+    </header>
+    <div class="docs-menu__body" data-doc-menu-slot></div>
+  </dialog>
+
+  <dialog class="docs-dialog docs-search-dialog" id="docs-search-dialog" aria-labelledby="docs-search-title" data-doc-search-dialog>
+    <header class="docs-dialog__head">
+      <h2 id="docs-search-title">Search documentation</h2>
+      <button class="btn btn-icon" type="button" aria-label="Close documentation search" data-doc-close><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
+    </header>
+    <div data-doc-search-dialog-slot></div>
+  </dialog>
+  <p class="visually-hidden" role="status" data-doc-copy-status></p>
+</body>
+</html>

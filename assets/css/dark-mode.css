@@ -1,0 +1,178 @@
+/* Global theme overrides */
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --color-background: #161416;
+  --color-surface: #211d20;
+  --color-elevated: #2b2529;
+  --color-heading: #f8f3ee;
+  --color-text: #f8f3ee;
+  --color-muted: #c3b8be;
+  --color-border: #453b42;
+  --color-control-border: #8f8088;
+  --color-accent: #e3bace;
+  --color-focus: #e3bace;
+  --color-primary-border: #b17d97;
+  --color-primary-hover: #773753;
+  --color-primary-active: #58253c;
+  --color-scrim: rgb(10 8 10 / 65%);
+  --color-success: #a4d5b7;
+  --color-success-surface: #23372c;
+  --color-warning: #efd098;
+  --color-warning-surface: #3b3022;
+  --color-error: #ffabb9;
+  --color-error-surface: #402831;
+  --color-info: #b0cee6;
+  --color-info-surface: #263440;
+  --shadow-sm: 0 4px 12px rgb(0 0 0 / 18%);
+  --shadow-md: 0 12px 32px rgb(0 0 0 / 26%);
+}
+
+/* Brand artwork and theme control */
+[data-theme="dark"] .site-brand__art--light,
+[data-theme="dark"] .site-actions__theme .site-icon-moon {
+  display: none;
+}
+
+[data-theme="dark"] .site-brand__art--dark,
+[data-theme="dark"] .site-actions__theme .site-icon-sun {
+  display: block;
+}
+
+/* Utility page frames and stationery */
+[data-theme="dark"] .error-page .error-photo__frame {
+  background-color: var(--color-elevated);
+}
+
+[data-theme="dark"] .coming-soon-page {
+  --coming-surround: color-mix(in srgb, var(--color-burgundy) 32%, var(--color-background));
+  --coming-paper: var(--color-surface);
+  --coming-countdown-surface: var(--color-elevated);
+}
+
+/* Documentation reading surfaces */
+[data-theme="dark"] .documentation-page {
+  --docs-sidebar-bg: var(--color-background);
+  --docs-panel: var(--color-surface);
+  --docs-code-bg: var(--color-elevated);
+  --docs-hero: color-mix(in srgb, var(--color-burgundy) 68%, var(--color-background));
+}
+
+@media (width <= 360px) {
+  [data-theme="dark"] .documentation-page .docs-brand__wordmark { display: none; }
+}
+
+/* Home Page 1 surfaces and photo treatment */
+[data-theme="dark"] .home-page {
+  --home-service-surface: var(--color-elevated);
+  --home-journey-surface: var(--color-surface);
+  --home-lightbox-photo-surface: var(--color-background);
+}
+
+/* Home Page 2 editorial surfaces */
+[data-theme="dark"] .home-two {
+  --atelier-service-surface: var(--color-elevated);
+  --atelier-signature-surface: color-mix(in srgb, var(--color-burgundy) 22%, var(--color-surface));
+  --atelier-spotlight-surface: var(--color-surface);
+}
+
+/* Global footer palette */
+[data-theme="dark"] .site-footer {
+  --footer-surface: var(--color-surface);
+  --footer-title: var(--color-text);
+  --footer-copy: var(--color-muted);
+  --footer-highlight: var(--color-champagne);
+  --footer-rule: var(--color-border);
+}
+
+/* About Us editorial surfaces */
+[data-theme="dark"] .about-page {
+  --about-panel-surface: var(--color-surface);
+  --about-principles-surface: var(--color-surface);
+  --about-principles-copy: var(--color-muted);
+  --about-principles-rule: color-mix(in srgb, var(--color-champagne) 35%, var(--color-border));
+  --about-stat-surface: var(--color-elevated);
+}
+
+@media (width < 640px) {
+  [data-theme="dark"] .about-page :is(.about-hero, .about-consultation) {
+    background-color: var(--about-panel-surface);
+  }
+}
+
+/* Services editorial surfaces */
+[data-theme="dark"] .services-page {
+  --services-catalogue-surface: var(--color-elevated);
+  --services-band: var(--color-surface);
+  --services-band-copy: var(--color-muted);
+  --services-band-rule: color-mix(in srgb, var(--color-champagne) 34%, var(--color-border));
+}
+
+[data-theme="dark"] .services-page .services-consultation {
+  --services-band: var(--color-elevated);
+}
+
+/* Packages presentation, selections, and summary surfaces */
+[data-theme="dark"] .packages-page {
+  --packages-signature-surface: color-mix(in srgb, var(--color-burgundy) 23%, var(--color-elevated));
+  --packages-highlight-surface: color-mix(in srgb, var(--color-burgundy) 20%, var(--color-surface));
+  --packages-band: var(--color-surface);
+  --packages-band-copy: var(--color-muted);
+  --packages-band-rule: color-mix(in srgb, var(--color-champagne) 35%, var(--color-border));
+}
+
+[data-theme="dark"] .packages-page .packages-consultation {
+  --packages-band: var(--color-elevated);
+}
+
+/* Journal editorial surfaces */
+[data-theme="dark"] .blog-page {
+  --blog-masthead-surface: var(--color-surface);
+  --blog-toolbar-surface: var(--color-surface);
+  --blog-letter-surface: var(--color-elevated);
+  --blog-index-surface: color-mix(in srgb, var(--color-burgundy) 58%, var(--color-surface));
+}
+
+/* Contact letter, consultation, and atelier surfaces */
+[data-theme="dark"] .contact-page {
+  --contact-letter: var(--color-surface);
+  --contact-form-surface: var(--color-surface);
+  --contact-ribbon-surface: var(--color-surface);
+  --contact-studio-surface: var(--color-background);
+  --contact-map-surface: var(--color-elevated);
+  --contact-band-surface: color-mix(in srgb, var(--color-burgundy) 66%, var(--color-surface));
+}
+
+/* Admin dashboard surfaces and chart series */
+[data-theme="dark"] .admin-dashboard {
+  --admin-sidebar-surface: #301e29;
+  --admin-welcome-surface: #46283a;
+  --admin-chart-one: #d896b3;
+  --admin-chart-two: #d1b387;
+  --admin-chart-three: #84b7a4;
+  --admin-chart-four: #c58e99;
+  --admin-chart-five: #ad9fbf;
+  --admin-chart-six: #c89e8b;
+  --admin-chat-sent: #3f2b37;
+}
+
+/* Client wedding-suite surfaces */
+[data-theme="dark"] .client-dashboard {
+  --admin-sidebar-surface: #35202c;
+  --admin-welcome-surface: #4d293e;
+  --client-letter: #2b2228;
+  --client-letter-line: color-mix(in srgb, var(--color-champagne) 39%, var(--color-border));
+  --client-countdown-surface: #38212e;
+}
+
+/* Account forms and editorial surfaces */
+[data-theme="dark"] .auth-page {
+  --auth-surface: var(--color-surface);
+  --auth-soft: var(--color-elevated);
+  --auth-editorial-surface: #3e2535;
+  --auth-photo-copy: #281922;
+}
+
+[data-theme="dark"] .auth-page .auth-logo .auth-logo__light,
+[data-theme="dark"] .auth-page .auth-icon-moon { display: none; }
+[data-theme="dark"] .auth-page .auth-logo .auth-logo__dark,
+[data-theme="dark"] .auth-page .auth-icon-sun { display: block; }

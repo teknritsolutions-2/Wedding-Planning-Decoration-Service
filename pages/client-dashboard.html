@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Client Dashboard | ÉVERA</title>
+  <script src="../assets/js/main.js"></script>
+  <link rel="icon" href="../assets/images/evera-logo.svg#monogram" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl-mode.css">
+  <script src="../assets/js/vendor/chart.umd.min.js" defer></script>
+  <script src="../assets/js/dashboard.js" defer></script>
+</head>
+<body>
+  <div class="client-dashboard admin-dashboard" data-client-dashboard>
+    <a class="btn btn-primary site-skip-link" href="#main-content">Skip to wedding workspace</a>
+    <aside class="admin-sidebar" id="client-sidebar" aria-label="Your wedding navigation">
+      <div class="admin-sidebar__brand">
+        <a href="#overview" aria-label="ÉVERA wedding overview">
+          <img class="admin-sidebar__wordmark" src="../assets/images/evera-logo.svg#dark" width="152" height="44" alt="ÉVERA">
+          <img class="admin-sidebar__monogram" src="../assets/images/evera-logo.svg#monogram" width="38" height="38" alt="">
+        </a>
+        <p class="client-sidebar__suite">The Wedding Suite</p>
+      </div>
+      <nav class="admin-sidebar__nav" aria-label="Wedding planning modules" data-client-nav></nav>
+      <div class="admin-sidebar__foot"><span data-client-couple>Wedding Suite</span><span>Demo</span></div>
+    </aside>
+    <dialog class="admin-drawer" id="client-drawer" aria-labelledby="client-drawer-title" data-client-drawer>
+      <div class="admin-drawer__head"><h2 id="client-drawer-title">Your Wedding Suite</h2><button class="btn btn-icon" type="button" data-action="close-drawer" aria-label="Close navigation" data-client-icon="x"></button></div>
+      <nav class="admin-sidebar__nav" aria-label="Mobile wedding planning modules" data-client-mobile-nav></nav>
+    </dialog>
+    <div class="admin-shell">
+      <header class="admin-topbar">
+        <div class="admin-topbar__position">
+          <button class="btn btn-icon" type="button" data-action="sidebar" data-client-icon="menu" aria-label="Open navigation" aria-controls="client-sidebar" aria-expanded="false"></button>
+          <div class="admin-topbar__location"><span class="admin-topbar__breadcrumb" data-client-couple>Your Wedding Suite</span><p data-client-title>Overview</p></div>
+        </div>
+        <div class="admin-search admin-topbar__search" data-client-search>
+          <form role="search" data-client-search-form><label class="visually-hidden" for="client-search">Search your wedding suite</label><span data-client-icon="search" aria-hidden="true"></span><input class="form-control" type="search" id="client-search" placeholder="Search your wedding..." aria-controls="client-search-results" autocomplete="off"></form>
+          <div class="admin-search__results" id="client-search-results" hidden data-client-results></div>
+        </div>
+        <div class="admin-topbar__actions">
+          <button class="btn btn-icon admin-topbar__search-toggle" type="button" data-action="search" data-client-icon="search" aria-label="Search your wedding" aria-haspopup="dialog"></button>
+          <button class="btn btn-icon site-actions__theme" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="site-icon-moon" data-client-icon="moon"></span><span class="site-icon-sun" data-client-icon="sun"></span></button>
+          <button class="btn btn-icon admin-topbar__direction" type="button" data-direction-toggle aria-label="Switch text direction" data-client-icon="direction"></button>
+          <button class="btn btn-icon admin-topbar__messages" type="button" data-action="nav" data-view="messages" aria-label="Messages"><span data-client-icon="message"></span><span class="admin-count" data-client-mail hidden>0</span></button>
+          <button class="btn btn-icon" type="button" data-action="nav" data-view="notifications" aria-label="Notifications"><span data-client-icon="bell"></span><span class="admin-count" data-client-notices hidden>0</span></button>
+          <details class="admin-profile" data-client-profile>
+            <summary class="btn btn-icon" aria-label="Couple's account"><span class="admin-avatar" data-client-avatar></span></summary>
+            <div class="admin-profile__menu">
+              <button type="button" data-action="nav" data-view="profile">My Profile</button><button type="button" data-action="nav" data-view="settings">Settings</button>
+              <button class="admin-profile__theme" type="button" data-theme-toggle>Switch appearance</button><button class="admin-profile__direction" type="button" data-direction-toggle>Switch reading direction</button>
+              <a href="../index.html">View Website</a><button type="button" data-action="logout">Logout</button>
+            </div>
+          </details>
+        </div>
+      </header>
+      <main class="admin-workspace" id="main-content" tabindex="-1" data-client-workspace>
+        <noscript><h1>Your Wedding Suite</h1><p>Enable JavaScript to open the interactive demonstration.</p></noscript>
+      </main>
+    </div>
+    <dialog class="admin-dialog" data-client-dialog aria-labelledby="client-dialog-title">
+      <header class="admin-dialog__head"><h2 id="client-dialog-title"></h2><button class="btn btn-icon" type="button" data-action="close-dialog" data-client-icon="x" aria-label="Close dialog"></button></header>
+      <div class="admin-dialog__body" data-client-dialog-body></div>
+    </dialog>
+    <dialog class="admin-dialog" data-client-search-dialog aria-labelledby="client-search-title">
+      <header class="admin-dialog__head"><h2 id="client-search-title">Search Your Wedding</h2><button class="btn btn-icon" type="button" data-action="close-search" data-client-icon="x" aria-label="Close search"></button></header>
+      <div class="admin-dialog__body admin-search" data-client-search>
+        <form role="search" data-client-search-form><label class="visually-hidden" for="client-search-mobile">Search your wedding suite</label><span data-client-icon="search" aria-hidden="true"></span><input class="form-control" type="search" id="client-search-mobile" placeholder="Search your wedding..." aria-controls="client-search-mobile-results" autocomplete="off"></form>
+        <div class="admin-search__results" id="client-search-mobile-results" data-client-results></div>
+      </div>
+    </dialog>
+    <div class="admin-toast" role="status" aria-atomic="true" data-client-toast></div>
+  </div>
+</body>
+</html>

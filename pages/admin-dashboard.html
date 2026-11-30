@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin Dashboard | ÉVERA</title>
+  <script src="../assets/js/main.js"></script>
+  <link rel="icon" href="../assets/images/evera-logo.svg#monogram" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl-mode.css">
+  <script src="../assets/js/vendor/chart.umd.min.js" defer></script>
+  <script src="../assets/js/dashboard.js" defer></script>
+</head>
+<body>
+  <div class="admin-dashboard" data-admin-dashboard>
+    <a class="btn btn-primary site-skip-link" href="#admin-workspace">Skip to workspace</a>
+    <aside class="admin-sidebar" id="admin-sidebar" aria-label="Studio navigation">
+      <div class="admin-sidebar__brand">
+        <a href="#overview" aria-label="ÉVERA dashboard overview">
+          <img class="admin-sidebar__wordmark" src="../assets/images/evera-logo.svg#dark" width="152" height="44" alt="ÉVERA">
+          <img class="admin-sidebar__monogram" src="../assets/images/evera-logo.svg#monogram" width="38" height="38" alt="">
+        </a>
+      </div>
+      <nav class="admin-sidebar__nav" aria-label="Admin modules" data-admin-nav></nav>
+      <div class="admin-sidebar__foot"><span>Studio Administration</span><span>Demo workspace</span></div>
+    </aside>
+    <dialog class="admin-drawer" aria-labelledby="admin-drawer-title" data-admin-drawer>
+      <div class="admin-drawer__head"><h2 id="admin-drawer-title">Studio Navigation</h2><button class="btn btn-icon" type="button" data-action="close-drawer" aria-label="Close navigation" data-admin-icon="x"></button></div>
+      <nav class="admin-sidebar__nav" aria-label="Mobile admin modules" data-admin-mobile-nav></nav>
+    </dialog>
+    <div class="admin-shell">
+      <header class="admin-topbar">
+        <div class="admin-topbar__position">
+          <button class="btn btn-icon" type="button" data-action="toggle-sidebar" data-admin-icon="menu" aria-controls="admin-sidebar" aria-expanded="true" aria-label="Collapse navigation"></button>
+          <div class="admin-topbar__location">
+            <span class="admin-topbar__breadcrumb">Studio / Admin</span>
+            <p data-admin-current>Overview</p>
+          </div>
+        </div>
+        <div class="admin-search admin-topbar__search" data-admin-search>
+          <form role="search" data-admin-search-form>
+            <label class="visually-hidden" for="admin-search">Search the dashboard</label>
+            <span aria-hidden="true" data-admin-icon="search"></span>
+            <input class="form-control" type="search" id="admin-search" placeholder="Search weddings, clients, vendors..." autocomplete="off" aria-controls="admin-search-results">
+          </form>
+          <div class="admin-search__results" id="admin-search-results" hidden data-admin-search-results></div>
+        </div>
+        <div class="admin-topbar__actions">
+          <button class="btn btn-icon admin-topbar__search-toggle" type="button" data-action="open-search" data-admin-icon="search" aria-label="Search dashboard" aria-haspopup="dialog"></button>
+          <button class="btn btn-icon site-actions__theme" type="button" data-theme-toggle aria-label="Toggle dark mode"><span class="site-icon-moon" data-admin-icon="moon"></span><span class="site-icon-sun" data-admin-icon="sun"></span></button>
+          <button class="btn btn-icon admin-topbar__direction" type="button" data-direction-toggle data-admin-icon="direction" aria-label="Change reading direction"></button>
+          <button class="btn btn-icon admin-topbar__messages" type="button" data-action="module" data-view="messages" aria-label="Messages"><span data-admin-icon="message"></span><span class="admin-count" data-admin-unread hidden>0</span></button>
+          <button class="btn btn-icon" type="button" data-action="open-notifications" aria-label="Notifications" aria-haspopup="dialog"><span data-admin-icon="bell"></span><span class="admin-count" data-admin-alerts hidden>0</span></button>
+          <details class="admin-profile" data-admin-profile>
+            <summary class="btn btn-icon" aria-label="Admin account"><span class="admin-avatar">AD</span></summary>
+            <div class="admin-profile__menu"><button type="button" data-action="profile">My Profile</button><button type="button" data-action="module" data-view="settings">Account Settings</button><button class="admin-profile__theme" type="button" data-theme-toggle>Switch appearance</button><button class="admin-profile__direction" type="button" data-direction-toggle>Switch layout direction</button><a href="../index.html">View Website</a><button type="button" data-action="logout">Logout</button></div>
+          </details>
+        </div>
+      </header>
+      <main class="admin-workspace" id="admin-workspace" tabindex="-1" data-admin-workspace>
+        <noscript><h1>ÉVERA Studio Dashboard</h1><p>Enable JavaScript to open the interactive demo workspace.</p></noscript>
+      </main>
+    </div>
+    <dialog class="admin-dialog" aria-labelledby="admin-dialog-title" data-admin-dialog>
+      <header class="admin-dialog__head"><h2 id="admin-dialog-title"></h2><button class="btn btn-icon" type="button" data-action="close-dialog" data-admin-icon="x" aria-label="Close dialog"></button></header>
+      <div class="admin-dialog__body" data-admin-dialog-body></div>
+    </dialog>
+    <dialog class="admin-dialog" aria-labelledby="admin-search-title" data-admin-search-dialog>
+      <header class="admin-dialog__head"><h2 id="admin-search-title">Search the Studio</h2><button class="btn btn-icon" type="button" data-action="close-search" data-admin-icon="x" aria-label="Close search"></button></header>
+      <div class="admin-dialog__body admin-search" data-admin-search>
+        <form role="search" data-admin-search-form>
+          <label class="visually-hidden" for="admin-search-mobile">Search the dashboard</label>
+          <span aria-hidden="true" data-admin-icon="search"></span>
+          <input class="form-control" type="search" id="admin-search-mobile" placeholder="Search weddings, clients, vendors..." autocomplete="off" aria-controls="admin-search-mobile-results">
+        </form>
+        <div class="admin-search__results" id="admin-search-mobile-results" data-admin-search-results></div>
+      </div>
+    </dialog>
+    <div class="admin-toast" role="status" aria-atomic="true" data-admin-toast></div>
+  </div>
+</body>
+</html>

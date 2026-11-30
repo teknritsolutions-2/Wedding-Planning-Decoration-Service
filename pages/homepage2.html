@@ -1,0 +1,741 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-public-page>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Bespoke Wedding Atelier | ÉVERA</title>
+  <meta name="description" content="Discover ÉVERA’s bespoke wedding atelier for personal celebrations, fine-art floral design, and thoughtfully curated wedding experiences.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Bespoke Wedding Atelier | ÉVERA">
+  <meta property="og:description" content="Discover ÉVERA’s bespoke wedding atelier for personal celebrations, fine-art floral design, and thoughtfully curated wedding experiences.">
+  <meta property="og:image" content="../assets/images/atelier-hero-couple.webp">
+  <meta property="og:image:alt" content="A wedding couple descending the limestone stairs of a grand estate">
+  <link rel="preload" as="image" href="../assets/images/atelier-hero-couple-560.webp" media="(width < 640px)" fetchpriority="high">
+  <link rel="preload" as="image" href="../assets/images/atelier-hero-couple.webp" media="(width >= 640px)" fetchpriority="high">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "@id": "#evera-atelier-demo",
+      "name": "ÉVERA",
+      "description": "Demonstration wedding planning and floral design atelier for the ÉVERA HTML template.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "The Signature Experience",
+        "itemListElement": [
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Bespoke Wedding Planning"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Floral Artistry & Decoration"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Destination Celebrations"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Venue & Vendor Curation"}},
+          {"@type":"Offer","itemOffered":{"@type":"Service","name":"Wedding Day Management"}}
+        ]
+      }
+    }
+  </script>
+  <script src="../assets/js/main.js"></script>
+  <link rel="icon" href="../assets/images/evera-logo.svg#monogram" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/dark-mode.css">
+  <link rel="stylesheet" href="../assets/css/rtl-mode.css">
+</head>
+<body>
+  <a class="btn btn-primary site-skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container site-header__row">
+      <a class="site-brand" href="../index.html" aria-label="ÉVERA home">
+        <img class="site-brand__art site-brand__art--light" src="../assets/images/evera-logo.svg" width="152" height="44" alt="">
+        <img class="site-brand__art site-brand__art--dark" src="../assets/images/evera-logo.svg#dark" width="152" height="44" alt="">
+      </a>
+
+      <div class="site-header__nav-slot">
+        <nav class="site-nav" aria-label="Primary">
+          <ul class="site-nav__list">
+            <li class="site-nav__item">
+              <button class="site-nav__link" type="button" aria-expanded="false" aria-controls="nav-home" data-dropdown-toggle>
+                Home
+                <svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="site-dropdown" id="nav-home" hidden>
+                <li><a class="site-dropdown__link" href="../index.html">Home Page 1</a></li>
+                <li><a class="site-dropdown__link" href="homepage2.html">Home Page 2</a></li>
+              </ul>
+            </li>
+            <li class="site-nav__item"><a class="site-nav__link" href="about.html">About</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="services.html">Services</a></li>
+            <li class="site-nav__item"><a class="site-nav__link" href="packages.html">Packages</a></li>
+            <li class="site-nav__item">
+              <button class="site-nav__link" type="button" aria-expanded="false" aria-controls="nav-blog" data-dropdown-toggle>
+                Blog
+                <svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="site-dropdown" id="nav-blog" hidden>
+                <li><a class="site-dropdown__link" href="blog.html">Blog</a></li>
+                <li><a class="site-dropdown__link" href="blog-details.html">Blog Details</a></li>
+              </ul>
+            </li>
+            <li class="site-nav__item"><a class="site-nav__link" href="contact.html">Contact</a></li>
+            <li class="site-nav__item">
+              <button class="site-nav__link" type="button" aria-expanded="false" aria-controls="nav-dashboard" data-dropdown-toggle>
+                Dashboard
+                <svg class="site-nav__chevron" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
+              </button>
+              <ul class="site-dropdown" id="nav-dashboard" hidden>
+                <li><a class="site-dropdown__link" href="admin-dashboard.html">Admin Dashboard</a></li>
+                <li><a class="site-dropdown__link" href="client-dashboard.html">Client Dashboard</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="site-actions">
+        <button class="btn btn-icon site-actions__theme" type="button" aria-label="Switch to dark mode" title="Switch to dark mode" data-theme-toggle>
+          <svg class="site-icon-moon" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6.5 6.5 0 0 0 8.268 8.268c.344-.215.825-.004.803.401"/></svg>
+          <svg class="site-icon-sun" aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        </button>
+        <button class="btn btn-icon site-actions__direction" type="button" aria-label="Switch to right-to-left layout" title="Switch to right-to-left layout" data-direction-toggle>
+          <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 3 4 7l4 4M4 7h16m-4 6 4 4-4 4m4-4H4"/></svg>
+        </button>
+        <a class="btn btn-primary site-actions__login" href="login.html">Login</a>
+        <button class="btn btn-icon site-actions__menu" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-drawer" aria-haspopup="dialog">
+          <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <dialog class="site-drawer" id="site-drawer" aria-labelledby="drawer-title">
+      <div class="site-drawer__content">
+        <div class="site-drawer__heading">
+          <p class="site-drawer__title" id="drawer-title">Menu</p>
+          <button class="btn btn-icon site-drawer__close" type="button" aria-label="Close navigation" autofocus>
+            <svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m18 6-12 12M6 6l12 12"/></svg>
+          </button>
+        </div>
+        <div class="site-drawer__nav"></div>
+        <div class="site-drawer__login"></div>
+      </div>
+    </dialog>
+  </header>
+
+  <main class="home-two" id="main-content" tabindex="-1">
+    <section class="atelier-hero" aria-labelledby="atelier-title">
+      <div class="container atelier-hero__layout">
+        <div class="atelier-hero__copy">
+          <p class="section-label atelier-kicker">The Bespoke Wedding Atelier</p>
+          <h1 class="hero-title" id="atelier-title">The Art of<br> <em>Beautiful</em><br> Beginnings.</h1>
+          <p>For the romantics, the dreamers, and those who believe that extraordinary moments deserve extraordinary care. We create deeply personal wedding celebrations where thoughtful design meets effortless elegance.</p>
+          <div class="atelier-actions">
+            <a class="btn btn-primary" href="services.html">Discover Our Experiences</a>
+            <a class="btn btn-secondary" href="contact.html">Plan Your Celebration</a>
+          </div>
+        </div>
+        <picture class="atelier-hero__portrait">
+          <source media="(width < 640px)" srcset="../assets/images/atelier-hero-couple-560.webp" width="560" height="700">
+          <img src="../assets/images/atelier-hero-couple.webp" width="960" height="1200" alt="A couple walking down the limestone steps of a grand wedding estate" fetchpriority="high">
+        </picture>
+        <figure class="atelier-hero__strip">
+          <img src="../assets/images/atelier-hero-detail.webp" width="440" height="550" alt="White calla lilies, silk, and ivory bridal stationery" loading="lazy" decoding="async" fetchpriority="low">
+          <figcaption>
+            <span class="atelier-hero__edition" aria-hidden="true">01</span>
+            <span>Thoughtfully imagined. Beautifully brought to life.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section atelier-manifesto" aria-labelledby="atelier-manifesto-title">
+      <div class="container atelier-manifesto__layout">
+        <div class="atelier-manifesto__image atelier-manifesto__image--start">
+          <img src="../assets/images/atelier-manifesto-flowers.webp" width="560" height="720" alt="Ivory flowers held against the soft pleats of a bridal sleeve" loading="lazy" decoding="async">
+        </div>
+        <div class="atelier-manifesto__image atelier-manifesto__image--end">
+          <img src="../assets/images/atelier-manifesto-veil.webp" width="560" height="720" alt="A cathedral veil draping softly toward a sunlit limestone doorway" loading="lazy" decoding="async">
+        </div>
+        <div class="atelier-manifesto__copy text-center">
+          <svg class="atelier-manifesto__sprig" aria-hidden="true" focusable="false" width="68" height="36" viewBox="0 0 68 36" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 29c22 0 37-18 60-20M18 26c-.7-8 3.5-13.4 9.4-16.5 1.8 5.9-1.5 12.1-9.4 16.5Zm13-7C36 14 37.5 7.8 34 2.8c-5.6 4.6-6 10.2-3 16.2Zm7-3c6 1.2 14 1.7 19.6-3.1-6-3-12.6-.9-19.6 3.1ZM13 28c7 4.3 13.4 5 19.4 1.7-5.5-4.6-11.3-4.4-19.4-1.7Z"/></svg>
+          <p class="section-label">Our Philosophy</p>
+          <h2 class="section-title" id="atelier-manifesto-title">Beyond the Beautiful.<br> <em>Closer to the Heart.</em></h2>
+          <p>The most extraordinary weddings are not simply admired; they are deeply felt. We believe that every celebration should reflect the personalities, traditions, and dreams of the people at its heart.</p>
+          <p>Through intentional design, thoughtful storytelling, and meticulous attention to detail, we create experiences that are as meaningful as they are visually remarkable.</p>
+          <p class="atelier-manifesto__signature">Not simply a wedding.<br> A reflection of everything you are.</p>
+          <a class="btn btn-secondary" href="about.html">The Story Behind Our Craft</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atelier-services" aria-labelledby="atelier-services-title">
+      <div class="container">
+        <header class="section-header atelier-heading">
+          <p class="section-label atelier-kicker">Experiences Designed Around You</p>
+          <h2 class="section-title" id="atelier-services-title">The Signature Experience.</h2>
+          <p class="section-description">A collection of thoughtfully curated wedding services, designed to bring every extraordinary detail of your celebration together.</p>
+        </header>
+        <div class="atelier-services__layout" data-atelier-services>
+          <div class="atelier-services__index" data-atelier-tablist hidden></div>
+          <div class="atelier-services__panels">
+            <div class="atelier-service" data-atelier-service>
+              <h3 class="atelier-service__trigger" data-atelier-trigger hidden>
+                <button class="atelier-service__button" type="button" id="atelier-service-tab-1" aria-controls="atelier-service-panel-1" data-atelier-service-button>
+                  <span class="atelier-service__number" aria-hidden="true">01</span>
+                  <span>Bespoke Wedding Planning</span>
+                  <svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </button>
+              </h3>
+              <div class="atelier-service__panel" id="atelier-service-panel-1" data-atelier-service-panel>
+                <div class="atelier-service__photo">
+                  <img src="../assets/images/atelier-service-planning.webp" width="1040" height="585" alt="A wedding planner arranging venue sketches, flowers, and fabric samples across a studio table" loading="lazy" decoding="async">
+                </div>
+                <div class="atelier-service__copy">
+                  <h3>Bespoke Wedding Planning</h3>
+                  <p>A completely personalized planning experience, bringing together creative concepts, carefully selected venues, exceptional vendors, and seamless execution.</p>
+                  <ul class="atelier-list atelier-service__list" role="list">
+                  <li>Personalized wedding concepts</li>
+                  <li>Complete planning management</li>
+                  <li>Vendor and venue coordination</li>
+                </ul>
+                  <a class="btn btn-secondary" href="services.html#wedding-planning">Explore Our Services</a>
+                </div>
+              </div>
+            </div>
+            <div class="atelier-service" data-atelier-service>
+              <h3 class="atelier-service__trigger" data-atelier-trigger hidden>
+                <button class="atelier-service__button" type="button" id="atelier-service-tab-2" aria-controls="atelier-service-panel-2" data-atelier-service-button>
+                  <span class="atelier-service__number" aria-hidden="true">02</span>
+                  <span>Floral Artistry &amp; Decoration</span>
+                  <svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </button>
+              </h3>
+              <div class="atelier-service__panel" id="atelier-service-panel-2" data-atelier-service-panel>
+                <div class="atelier-service__photo">
+                  <img src="../assets/images/atelier-service-floral.webp" width="1040" height="585" alt="Ivory and blush flowers climbing limestone columns at a wedding ceremony" loading="lazy" decoding="async">
+                </div>
+                <div class="atelier-service__copy">
+                  <h3>Floral Artistry &amp; Decoration</h3>
+                  <p>Transform extraordinary spaces into meaningful celebrations through bespoke floral installations, artistic styling, and carefully considered decorative details.</p>
+                  <ul class="atelier-list atelier-service__list" role="list">
+                  <li>Custom floral installations</li>
+                  <li>Ceremony and reception styling</li>
+                  <li>Personalized decor concepts</li>
+                </ul>
+                  <a class="btn btn-secondary" href="services.html#decoration-styling">Explore Our Services</a>
+                </div>
+              </div>
+            </div>
+            <div class="atelier-service" data-atelier-service>
+              <h3 class="atelier-service__trigger" data-atelier-trigger hidden>
+                <button class="atelier-service__button" type="button" id="atelier-service-tab-3" aria-controls="atelier-service-panel-3" data-atelier-service-button>
+                  <span class="atelier-service__number" aria-hidden="true">03</span>
+                  <span>Destination Celebrations</span>
+                  <svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </button>
+              </h3>
+              <div class="atelier-service__panel" id="atelier-service-panel-3" data-atelier-service-panel>
+                <div class="atelier-service__photo">
+                  <img src="../assets/images/atelier-service-destination.webp" width="1040" height="585" alt="Wedding tables overlooking a rugged Mediterranean coastline from a historic villa" loading="lazy" decoding="async">
+                </div>
+                <div class="atelier-service__copy">
+                  <h3>Destination Celebrations</h3>
+                  <p>Celebrate in remarkable destinations with an experienced planning team that brings together hospitality, logistics, and beautiful multi-day experiences.</p>
+                  <ul class="atelier-list atelier-service__list" role="list">
+                  <li>Destination research</li>
+                  <li>Guest hospitality</li>
+                  <li>Multi-day event coordination</li>
+                </ul>
+                  <a class="btn btn-secondary" href="services.html#destination-weddings">Explore Our Services</a>
+                </div>
+              </div>
+            </div>
+            <div class="atelier-service" data-atelier-service>
+              <h3 class="atelier-service__trigger" data-atelier-trigger hidden>
+                <button class="atelier-service__button" type="button" id="atelier-service-tab-4" aria-controls="atelier-service-panel-4" data-atelier-service-button>
+                  <span class="atelier-service__number" aria-hidden="true">04</span>
+                  <span>Venue &amp; Vendor Curation</span>
+                  <svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </button>
+              </h3>
+              <div class="atelier-service__panel" id="atelier-service-panel-4" data-atelier-service-panel>
+                <div class="atelier-service__photo">
+                  <img src="../assets/images/atelier-service-curation.webp" width="1040" height="585" alt="A landscaped estate avenue set for a wedding ceremony" loading="lazy" decoding="async">
+                </div>
+                <div class="atelier-service__copy">
+                  <h3>Venue &amp; Vendor Curation</h3>
+                  <p>Discover exceptional venues and trusted creative professionals carefully selected to complement your wedding vision and requirements.</p>
+                  <ul class="atelier-list atelier-service__list" role="list">
+                  <li>Venue recommendations</li>
+                  <li>Vendor selection</li>
+                  <li>Professional coordination</li>
+                </ul>
+                  <a class="btn btn-secondary" href="services.html#venue-vendor-curation">Explore Our Services</a>
+                </div>
+              </div>
+            </div>
+            <div class="atelier-service" data-atelier-service>
+              <h3 class="atelier-service__trigger" data-atelier-trigger hidden>
+                <button class="atelier-service__button" type="button" id="atelier-service-tab-5" aria-controls="atelier-service-panel-5" data-atelier-service-button>
+                  <span class="atelier-service__number" aria-hidden="true">05</span>
+                  <span>Wedding Day Management</span>
+                  <svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-7-7 7 7-7 7"/></svg>
+                </button>
+              </h3>
+              <div class="atelier-service__panel" id="atelier-service-panel-5" data-atelier-service-panel>
+                <div class="atelier-service__photo">
+                  <img src="../assets/images/atelier-service-management.webp" width="1040" height="585" alt="A wedding coordinator conferring with venue staff as candles and flowers are set out" loading="lazy" decoding="async">
+                </div>
+                <div class="atelier-service__copy">
+                  <h3>Wedding Day Management</h3>
+                  <p>Enjoy your celebration without distractions while our team oversees schedules, logistics, vendors, and every important moment.</p>
+                  <ul class="atelier-list atelier-service__list" role="list">
+                  <li>Detailed event timelines</li>
+                  <li>On-site management</li>
+                  <li>Seamless event coordination</li>
+                </ul>
+                  <a class="btn btn-secondary" href="services.html#wedding-coordination">Explore Our Services</a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atelier-themes" aria-labelledby="atelier-themes-title">
+      <div class="container" data-atelier-rail aria-roledescription="carousel" role="group" aria-labelledby="atelier-themes-title">
+        <div class="atelier-themes__head">
+          <header class="section-header atelier-heading">
+          <p class="section-label atelier-kicker">A World of Wedding Possibilities</p>
+          <h2 class="section-title" id="atelier-themes-title">Celebrations With Character.</h2>
+          <p class="section-description">From the romance of a botanical garden to the grandeur of a royal estate, discover wedding styles that beautifully reflect your unique personality.</p>
+        </header>
+          <div class="atelier-rail__controls" data-atelier-controls hidden>
+            <div class="atelier-rail__arrows">
+              <button class="btn btn-icon" type="button" aria-label="Previous wedding theme" data-atelier-prev><svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+              <button class="btn btn-icon" type="button" aria-label="Next wedding theme" data-atelier-next><svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
+          </div>
+        </div>
+        <ul class="atelier-rail atelier-themes__rail" aria-label="Wedding themes" role="list" tabindex="0" data-atelier-track>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-royal.webp" width="600" height="800" alt="Gilded palace interiors and cascading ivory flowers at a wedding ceremony" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">01</span>
+              <h3>The Royal Affair</h3>
+              <p>Grand architecture, luxurious fabrics, regal floral installations, and timeless ceremonial details.</p>
+            </div>
+          </li>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-botanical.webp" width="600" height="800" alt="A greenhouse ceremony aisle framed by ferns and cream roses" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">02</span>
+              <h3>The Botanical Romance</h3>
+              <p>Natural greenery, abundant florals, garden settings, and beautifully organic design.</p>
+            </div>
+          </li>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-coastal.webp" width="600" height="800" alt="White linen and cream flowers at a cliffside wedding above the ocean" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">03</span>
+              <h3>The Coastal Escape</h3>
+              <p>Oceanfront ceremonies, soft neutral tones, flowing fabrics, and relaxed sophistication.</p>
+            </div>
+          </li>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-modern.webp" width="600" height="800" alt="Calla lilies and carved stone blocks in a minimalist wedding setting" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">04</span>
+              <h3>The Modern Muse</h3>
+              <p>Architectural styling, refined minimalism, contemporary details, and elegant simplicity.</p>
+            </div>
+          </li>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-candlelit.webp" width="600" height="800" alt="Candles and claret flowers glowing over an intimate reception table" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">05</span>
+              <h3>The Candlelit Celebration</h3>
+              <p>Warm lighting, romantic tablescapes, rich textures, and intimate evening experiences.</p>
+            </div>
+          </li>
+          <li class="atelier-theme">
+            <img src="../assets/images/atelier-theme-tradition.webp" width="600" height="800" alt="A carved South Asian wedding pavilion dressed in jasmine and burgundy roses" loading="lazy" decoding="async">
+            <div class="atelier-theme__caption">
+              <span class="atelier-theme__number" aria-hidden="true">06</span>
+              <h3>The Timeless Tradition</h3>
+              <p>Meaningful cultural traditions, elegant ceremonial spaces, and beautifully considered heritage-inspired details.</p>
+            </div>
+          </li>
+        </ul>
+        <div class="atelier-themes__progress" data-atelier-controls hidden>
+          <progress value="1" max="6" aria-hidden="true" data-atelier-progress></progress>
+          <span aria-live="polite" dir="ltr" data-atelier-count>01 / 06</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atelier-feature" aria-labelledby="atelier-feature-title">
+      <div class="container">
+        <div class="atelier-feature__eyebrow">
+          <p class="section-label atelier-kicker">The Wedding Edit — 01</p>
+          <p class="atelier-demo">Illustrative wedding concept</p>
+        </div>
+        <div class="atelier-feature__photo">
+          <img src="../assets/images/atelier-feature-estate.webp" width="1500" height="650" alt="A candlelit estate orangery banquet with ivory florals and champagne textiles" loading="lazy" decoding="async">
+        </div>
+        <div class="atelier-feature__editorial">
+          <div class="atelier-feature__title">
+            <p class="section-label">Estate Wedding</p>
+            <h2 class="section-title" id="atelier-feature-title">An Evening of<br> <em>Timeless Romance.</em></h2>
+            <p>A luxurious estate celebration combining ivory florals, champagne details, candlelit tables, and sophisticated architectural surroundings.</p>
+          </div>
+          <div class="atelier-feature__story">
+            <p>Set against the graceful architecture of an elegant estate, this celebration was imagined as a timeless expression of romance. Layers of ivory florals, warm candlelight, and delicate champagne details created an atmosphere that felt intimate, sophisticated, and deeply personal.</p>
+            <p>Every element was carefully considered, from the ceremony setting to the final reception details, bringing together a seamless celebration filled with unforgettable moments.</p>
+          </div>
+          <div class="atelier-feature__highlights">
+            <h3>Design Highlights</h3>
+            <ul class="atelier-list atelier-feature__list" role="list">
+                  <li>Bespoke floral installations</li>
+                  <li>Elegant candlelit reception</li>
+                  <li>Thoughtfully curated guest experience</li>
+                </ul>
+            <a class="btn btn-secondary" href="contact.html">Create Your Own Celebration</a>
+          </div>
+        </div>
+        <dl class="atelier-feature__ribbon">
+          <div><dt>Wedding Style</dt><dd>Timeless Elegance</dd></div>
+          <div><dt>Celebration</dt><dd>Estate Wedding</dd></div>
+          <div><dt>Design Palette</dt><dd>Ivory &amp; Champagne</dd></div>
+          <div><dt>Experience</dt><dd>Bespoke Planning</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="section atelier-packages" aria-labelledby="atelier-packages-title">
+      <div class="container">
+        <header class="section-header atelier-heading">
+          <p class="section-label atelier-kicker">Personalized Wedding Experiences</p>
+          <h2 class="section-title" id="atelier-packages-title">Curated for Your Forever.</h2>
+          <p class="section-description">Every celebration is different. Our thoughtfully designed wedding experiences offer the flexibility, creativity, and personal attention needed to make your vision a reality.</p>
+        </header>
+        <div class="grid-3 atelier-packages__grid">
+          <article class="atelier-package">
+            <header class="atelier-package__head">
+              <div class="atelier-package__edition">
+                <span aria-hidden="true">01</span>
+              </div>
+              <h3>The Essential</h3>
+              <p>Beautiful beginnings.</p>
+            </header>
+            <p class="atelier-package__description">A thoughtfully curated planning experience for intimate celebrations and meaningful wedding moments.</p>
+            <ul class="atelier-list atelier-package__features" role="list">
+                  <li>Wedding concept consultation</li>
+                  <li>Essential planning assistance</li>
+                  <li>Venue and vendor guidance</li>
+                  <li>Wedding day coordination</li>
+                </ul>
+            <p class="atelier-package__proposal">Personalized Proposal</p>
+            <div class="atelier-package__action">
+              <a class="btn btn-secondary" href="packages.html#package-essential">Discover Essential</a>
+            </div>
+          </article>
+          <article class="atelier-package atelier-package--signature">
+            <header class="atelier-package__head">
+              <div class="atelier-package__edition">
+                <span aria-hidden="true">02</span>
+                <span class="atelier-package__popular">Most Popular</span>
+              </div>
+              <h3>The Signature</h3>
+              <p>An extraordinary celebration.</p>
+            </header>
+            <p class="atelier-package__description">Our most comprehensive planning experience, combining personalized design, exceptional styling, and complete coordination.</p>
+            <ul class="atelier-list atelier-package__features" role="list">
+                  <li>Full wedding planning</li>
+                  <li>Bespoke decor and floral design</li>
+                  <li>Complete vendor management</li>
+                  <li>Dedicated wedding coordinator</li>
+                  <li>Detailed event execution</li>
+                </ul>
+            <p class="atelier-package__proposal">Personalized Proposal</p>
+            <div class="atelier-package__action">
+              <a class="btn btn-primary" href="packages.html#package-signature">Discover Signature</a>
+            </div>
+          </article>
+          <article class="atelier-package">
+            <header class="atelier-package__head">
+              <div class="atelier-package__edition">
+                <span aria-hidden="true">03</span>
+              </div>
+              <h3>The Prestige</h3>
+              <p>Exclusively yours.</p>
+            </header>
+            <p class="atelier-package__description">A completely bespoke luxury wedding experience designed for extraordinary celebrations without compromise.</p>
+            <ul class="atelier-list atelier-package__features" role="list">
+                  <li>Exclusive personalized planning</li>
+                  <li>Luxury venue and vendor curation</li>
+                  <li>Premium floral installations</li>
+                  <li>Multi-day celebration management</li>
+                  <li>Dedicated planning team</li>
+                </ul>
+            <p class="atelier-package__proposal">Personalized Proposal</p>
+            <div class="atelier-package__action">
+              <a class="btn btn-secondary" href="packages.html#package-prestige">Discover Prestige</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section atelier-spotlight" aria-labelledby="atelier-spotlight-title">
+      <div class="container" data-atelier-rail data-atelier-autoplay role="group" aria-roledescription="carousel" aria-labelledby="atelier-spotlight-title" aria-describedby="atelier-spotlight-note">
+        <div class="atelier-spotlight__head">
+          <header class="section-header atelier-heading">
+          <p class="section-label atelier-kicker">The Words That Stay With Us</p>
+          <h2 class="section-title" id="atelier-spotlight-title">Stories Written in Love.</h2>
+        </header>
+          <div class="atelier-spotlight__meta">
+            <p class="atelier-demo" id="atelier-spotlight-note">Illustrative testimonials</p>
+            <button class="btn btn-icon atelier-spotlight__play" type="button" aria-label="Pause testimonials" title="Pause testimonials" data-atelier-playback data-playing hidden>
+              <svg data-atelier-pause-icon aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5H6v14h3zm9 0h-3v14h3z"/></svg>
+              <svg data-atelier-play-icon aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m6 4 14 8-14 8Z"/></svg>
+            </button>
+          </div>
+        </div>
+        <ul class="atelier-rail atelier-spotlight__rail" aria-label="Couple testimonials" role="list" tabindex="0" data-atelier-track>
+          <li class="atelier-spotlight__story">
+            <div class="atelier-spotlight__portrait">
+              <img src="../assets/images/atelier-review-charlotte-alexander.webp" width="720" height="900" alt="A couple leaning together beneath an estate portico" loading="lazy" decoding="async">
+              <span class="atelier-spotlight__number" aria-hidden="true">01</span>
+            </div>
+            <figure class="atelier-spotlight__quote">
+              <span class="atelier-spotlight__mark" aria-hidden="true">“</span>
+              <blockquote><p>From the very first conversation, we knew our celebration was in extraordinary hands. Every detail reflected our story, and every moment felt effortless, beautiful, and completely ours.</p></blockquote>
+              <div class="atelier-spotlight__stars" role="img" aria-label="5 out of 5 stars, sample rating">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+              </div>
+              <figcaption>
+                <span class="atelier-spotlight__names">Charlotte &amp; Alexander</span>
+                <span class="atelier-spotlight__style">Estate Wedding</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="atelier-spotlight__story">
+            <div class="atelier-spotlight__portrait">
+              <img src="../assets/images/atelier-review-victoria-daniel.webp" width="720" height="900" alt="A wedding couple embracing above a softly lit coastline" loading="lazy" decoding="async">
+              <span class="atelier-spotlight__number" aria-hidden="true">02</span>
+            </div>
+            <figure class="atelier-spotlight__quote">
+              <span class="atelier-spotlight__mark" aria-hidden="true">“</span>
+              <blockquote><p>They created more than a wedding. They created an experience that brought our families together in the most beautiful way. We will treasure those memories forever.</p></blockquote>
+              <div class="atelier-spotlight__stars" role="img" aria-label="5 out of 5 stars, sample rating">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+              </div>
+              <figcaption>
+                <span class="atelier-spotlight__names">Victoria &amp; Daniel</span>
+                <span class="atelier-spotlight__style">Destination Celebration</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="atelier-spotlight__story">
+            <div class="atelier-spotlight__portrait">
+              <img src="../assets/images/atelier-review-eleanor-william.webp" width="720" height="900" alt="A smiling wedding couple among the greenery of an English garden" loading="lazy" decoding="async">
+              <span class="atelier-spotlight__number" aria-hidden="true">03</span>
+            </div>
+            <figure class="atelier-spotlight__quote">
+              <span class="atelier-spotlight__mark" aria-hidden="true">“</span>
+              <blockquote><p>Their creativity, warmth, and attention to detail made the entire journey unforgettable. Our wedding felt intimate, elegant, and more meaningful than we could have imagined.</p></blockquote>
+              <div class="atelier-spotlight__stars" role="img" aria-label="5 out of 5 stars, sample rating">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+              </div>
+              <figcaption>
+                <span class="atelier-spotlight__names">Eleanor &amp; William</span>
+                <span class="atelier-spotlight__style">Garden Wedding</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="atelier-spotlight__story">
+            <div class="atelier-spotlight__portrait">
+              <img src="../assets/images/atelier-review-grace-oliver.webp" width="720" height="900" alt="A wedding couple holding each other near candlelit stone arches" loading="lazy" decoding="async">
+              <span class="atelier-spotlight__number" aria-hidden="true">04</span>
+            </div>
+            <figure class="atelier-spotlight__quote">
+              <span class="atelier-spotlight__mark" aria-hidden="true">“</span>
+              <blockquote><p>Every element was thoughtfully considered, from the floral arrangements to the final candlelit moments. We felt genuinely cared for throughout the entire experience.</p></blockquote>
+              <div class="atelier-spotlight__stars" role="img" aria-label="5 out of 5 stars, sample rating">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+              </div>
+              <figcaption>
+                <span class="atelier-spotlight__names">Grace &amp; Oliver</span>
+                <span class="atelier-spotlight__style">Luxury Reception</span>
+              </figcaption>
+            </figure>
+          </li>
+          <li class="atelier-spotlight__story">
+            <div class="atelier-spotlight__portrait">
+              <img src="../assets/images/atelier-review-audrey-benjamin.webp" width="720" height="900" alt="A wedding couple in formal attire in a sunlit stone courtyard" loading="lazy" decoding="async">
+              <span class="atelier-spotlight__number" aria-hidden="true">05</span>
+            </div>
+            <figure class="atelier-spotlight__quote">
+              <span class="atelier-spotlight__mark" aria-hidden="true">“</span>
+              <blockquote><p>They understood exactly what mattered to us and transformed our ideas into a celebration filled with warmth, beauty, and unforgettable moments.</p></blockquote>
+              <div class="atelier-spotlight__stars" role="img" aria-label="5 out of 5 stars, sample rating">
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+                <svg aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8-6.2-3.2-6.2 3.2L7 14.2l-5-4.9 6.9-1L12 2Z"/></svg>
+              </div>
+              <figcaption>
+                <span class="atelier-spotlight__names">Audrey &amp; Benjamin</span>
+                <span class="atelier-spotlight__style">Intimate Celebration</span>
+              </figcaption>
+            </figure>
+          </li>
+        </ul>
+        <div class="atelier-spotlight__controls" data-atelier-controls hidden>
+          <span dir="ltr" data-atelier-count>01 / 05</span>
+          <div class="atelier-rail__arrows">
+              <button class="btn btn-icon" type="button" aria-label="Previous testimonial" data-atelier-prev><svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"/></svg></button>
+              <button class="btn btn-icon" type="button" aria-label="Next testimonial" data-atelier-next><svg data-directional aria-hidden="true" focusable="false" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"/></svg></button>
+            </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-sm atelier-invitation" aria-labelledby="atelier-invitation-title">
+      <div class="container">
+        <div class="atelier-invitation__card text-center">
+          <svg class="atelier-invitation__sprig atelier-invitation__sprig--start" aria-hidden="true" focusable="false" width="68" height="36" viewBox="0 0 68 36" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 29c22 0 37-18 60-20M18 26c-.7-8 3.5-13.4 9.4-16.5 1.8 5.9-1.5 12.1-9.4 16.5Zm13-7C36 14 37.5 7.8 34 2.8c-5.6 4.6-6 10.2-3 16.2Zm7-3c6 1.2 14 1.7 19.6-3.1-6-3-12.6-.9-19.6 3.1ZM13 28c7 4.3 13.4 5 19.4 1.7-5.5-4.6-11.3-4.4-19.4-1.7Z"/></svg>
+          <svg class="atelier-invitation__sprig atelier-invitation__sprig--end" aria-hidden="true" focusable="false" width="68" height="36" viewBox="0 0 68 36" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 29c22 0 37-18 60-20M18 26c-.7-8 3.5-13.4 9.4-16.5 1.8 5.9-1.5 12.1-9.4 16.5Zm13-7C36 14 37.5 7.8 34 2.8c-5.6 4.6-6 10.2-3 16.2Zm7-3c6 1.2 14 1.7 19.6-3.1-6-3-12.6-.9-19.6 3.1ZM13 28c7 4.3 13.4 5 19.4 1.7-5.5-4.6-11.3-4.4-19.4-1.7Z"/></svg>
+          <img class="atelier-invitation__monogram" src="../assets/images/evera-logo.svg#monogram" width="56" height="56" alt="" loading="lazy">
+          <p class="section-label">A Personal Invitation</p>
+          <h2 class="section-title" id="atelier-invitation-title">Something Beautiful<br> <em>Begins With You.</em></h2>
+          <p class="atelier-invitation__description">Every extraordinary celebration begins with a conversation. Tell us about your dreams, your story, and the moments you imagine. Together, we will create a wedding that feels beautifully and unmistakably yours.</p>
+          <p class="atelier-invitation__signature">With love, thoughtfulness, and timeless elegance.</p>
+          <div class="atelier-actions">
+            <a class="btn btn-primary" href="contact.html">Begin Your Wedding Journey</a>
+            <a class="btn btn-secondary" href="packages.html">Discover Our Packages</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-brand">
+        <a class="footer-brand__link" href="../index.html" aria-label="ÉVERA home">
+          <img class="footer-brand__art" src="../assets/images/evera-logo.svg#dark" width="152" height="44" alt="ÉVERA" loading="lazy">
+        </a>
+        <p class="footer-brand__descriptor">Weddings &amp; Celebrations</p>
+      </div>
+      <div class="footer-divider" aria-hidden="true">
+        <svg width="9" height="9" viewBox="0 0 10 10" fill="none" stroke="currentColor"><path d="M5 1 9 5 5 9 1 5Z"/></svg>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h2 class="footer-heading">Beautiful Beginnings.</h2>
+          <p class="footer-description">We believe every love story deserves an extraordinary celebration. Through thoughtful planning, exquisite design, and seamless coordination, we create timeless wedding experiences that beautifully reflect your journey together.</p>
+          <ul class="footer-socials" role="list" aria-label="Demo social profiles">
+            <li><span class="btn btn-icon footer-social" role="link" aria-disabled="true" aria-label="Instagram demo placeholder" title="Instagram demo placeholder"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7a4 4 0 0 1 4 -4h10a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-10a4 4 0 0 1 -4 -4l0 -10" /><path d="M8.5 12a3.5 3.5 0 1 0 7 0a3.5 3.5 0 0 0 -7 0" /><path d="M17 7v.01" /></svg></span></li>
+            <li><span class="btn btn-icon footer-social" role="link" aria-disabled="true" aria-label="Facebook demo placeholder" title="Facebook demo placeholder"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M7 10v4h3v7h4v-7h3l1 -4h-4v-2a1 1 0 0 1 1 -1h3v-4h-3a5 5 0 0 0 -5 5v2h-3" /></svg></span></li>
+            <li><span class="btn btn-icon footer-social" role="link" aria-disabled="true" aria-label="Pinterest demo placeholder" title="Pinterest demo placeholder"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M8 20l4 -9" /><path d="M10.7 14c.437 1.263 1.43 2 2.55 2c2.071 0 3.75 -1.554 3.75 -4a5 5 0 1 0 -9.7 1.7" /><path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" /></svg></span></li>
+            <li><span class="btn btn-icon footer-social" role="link" aria-disabled="true" aria-label="YouTube demo placeholder" title="YouTube demo placeholder"><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8a4 4 0 0 1 4 -4h12a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-12a4 4 0 0 1 -4 -4v-8" /><path d="M10 9l5 3l-5 3l0 -6" /></svg></span></li>
+          </ul>
+          <p class="footer-note">Demo social profiles</p>
+        </div>
+
+        <nav class="footer-column" aria-labelledby="footer-discover">
+          <h2 class="footer-heading" id="footer-discover">Discover</h2>
+          <ul class="footer-links" role="list">
+            <li><a class="footer-link" href="../index.html">Home</a></li>
+            <li><a class="footer-link" href="about.html">About Us</a></li>
+            <li><a class="footer-link" href="services.html">Our Services</a></li>
+            <li><a class="footer-link" href="packages.html">Wedding Packages</a></li>
+            <li><a class="footer-link" href="blog.html">Wedding Journal</a></li>
+            <li><a class="footer-link" href="contact.html">Contact Us</a></li>
+          </ul>
+        </nav>
+
+        <nav class="footer-column" aria-labelledby="footer-expertise">
+          <h2 class="footer-heading" id="footer-expertise">Our Expertise</h2>
+          <ul class="footer-links" role="list">
+            <li><a class="footer-link" href="services.html">Bespoke Wedding Planning</a></li>
+            <li><a class="footer-link" href="services.html">Floral Artistry &amp; Decoration</a></li>
+            <li><a class="footer-link" href="services.html">Destination Weddings</a></li>
+            <li><a class="footer-link" href="services.html">Venue &amp; Vendor Curation</a></li>
+            <li><a class="footer-link" href="services.html">Wedding Day Coordination</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-column">
+          <h2 class="footer-heading">Get in Touch</h2>
+          <address class="footer-contact" aria-describedby="footer-contact-demo">
+            <p class="footer-note" id="footer-contact-demo">Demo contact details</p>
+            <ul class="footer-contact__list" role="list">
+              <li><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></svg><span>Wedding studio address</span></li>
+              <li><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" /></svg><span>Studio phone number</span></li>
+              <li><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" /><rect x="2" y="4" width="20" height="16" rx="2" /></svg><bdi dir="ltr">studio@evera.example</bdi></li>
+              <li><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 6v6l4 2" /></svg><span><bdi dir="ltr">Mon–Fri, 10:00–18:00</bdi></span></li>
+            </ul>
+          </address>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright"><bdi dir="ltr">© <span data-footer-year>2026</span> ÉVERA. All rights reserved.</bdi></p>
+        <ul class="footer-legal" role="list" aria-label="Legal information">
+          <li><button class="footer-link" type="button" commandfor="footer-privacy-dialog" command="show-modal" aria-haspopup="dialog" aria-controls="footer-privacy-dialog">Privacy Policy</button></li>
+          <li><button class="footer-link" type="button" commandfor="footer-terms-dialog" command="show-modal" aria-haspopup="dialog" aria-controls="footer-terms-dialog">Terms &amp; Conditions</button></li>
+        </ul>
+      </div>
+    </div>
+
+    <dialog class="modal footer-dialog" id="footer-privacy-dialog" aria-labelledby="footer-privacy-title" closedby="any" data-footer-dialog>
+      <div class="footer-dialog__heading">
+        <div>
+          <p class="section-label">Sample template content</p>
+          <h2 id="footer-privacy-title">Privacy Policy</h2>
+        </div>
+        <form method="dialog">
+          <button class="btn btn-icon" type="submit" aria-label="Close Privacy Policy" autofocus><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
+        </form>
+      </div>
+      <div class="footer-dialog__body">
+        <p>Add your studio’s published privacy policy here.</p>
+        <p>Explain which details the site collects, how the studio uses and stores them, and which service providers receive them. Include the privacy choices available to visitors and a verified contact for privacy requests.</p>
+      </div>
+    </dialog>
+
+    <dialog class="modal footer-dialog" id="footer-terms-dialog" aria-labelledby="footer-terms-title" closedby="any" data-footer-dialog>
+      <div class="footer-dialog__heading">
+        <div>
+          <p class="section-label">Sample template content</p>
+          <h2 id="footer-terms-title">Terms &amp; Conditions</h2>
+        </div>
+        <form method="dialog">
+          <button class="btn btn-icon" type="submit" aria-label="Close Terms &amp; Conditions" autofocus><svg aria-hidden="true" focusable="false" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><path d="m18 6-12 12M6 6l12 12"/></svg></button>
+        </form>
+      </div>
+      <div class="footer-dialog__body">
+        <p>Add your studio’s approved website and service terms here.</p>
+        <p>Describe how inquiries and bookings work. Include the relevant deposit, payment, rescheduling, and cancellation terms, along with a verified contact for questions.</p>
+      </div>
+    </dialog>
+  </footer>
+</body>
+</html>
